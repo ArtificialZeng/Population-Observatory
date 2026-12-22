@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Where the lines cross · World death counts, 1950–2023</title>
+<style>
+:root{--bg:#f8f7f2;--ink:#132f3a;--old:#006b63;--young:#ae491e;--line:#c5d3cf;--soft:#e5efea;--sub:#455e67}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+html:lang(en) .zh,html:lang(zh-CN) .en{display:none!important}main,header,footer{margin:auto;width:min(1080px,92%)}nav,.legend,.actions,.metrics,.year,.barrow{display:flex;align-items:center;flex-wrap:wrap;gap:12px}nav,.year{justify-content:space-between}nav{padding:18px 0;border-bottom:1px solid var(--ink)}button,select{background:white;border:1px solid #b4c6c4;padding:10px 13px;font:inherit;color:var(--ink);border-radius:5px;max-width:100%;cursor:pointer}button:hover,select:hover{border-color:var(--old)}#lang{padding:6px 16px;background:transparent}.eyebrow{font-weight:700;font-size:12px;letter-spacing:.12em;color:var(--old)}h1,h2,.big{font:500 clamp(32px,4.9vw,63px)/1.06 Georgia,"Songti SC",serif;letter-spacing:-.035em;margin:14px 0}h2{font-size:clamp(25px,3.2vw,37px);line-height:1.16}.zh{letter-spacing:0}.zh:is(h1,h2){line-height:1.28}.intro{font-size:clamp(17px,2vw,21px);max-width:870px;margin:10px 0 22px}header h1{margin-top:30px}section{margin:30px 0;border-top:1px solid var(--line);padding-top:23px}.explore{padding:18px 22px 14px;background:#fff;border:1px solid var(--line);margin-top:13px;border-radius:10px;box-shadow:0 6px 20px #0c373704}label,.small,footer{font-size:14px;color:var(--sub)}.actions label{flex:1;min-width:154px}label select{display:block;margin-top:3px;width:100%;font-weight:600;font-size:14px}.metrics{align-items:stretch;margin:22px 0 8px;gap:0}.metrics div{flex:1;padding-left:15px;border-left:3px solid currentColor}.metrics b,.big{display:block;font-size:clamp(25px,3vw,38px);font-weight:600;line-height:1.2;letter-spacing:-.025em}.metrics span{font-size:14px}.old{color:var(--old)}.young{color:var(--young)}.year{font-weight:600;margin-top:14px}.year input{flex:1;min-width:100px;accent-color:var(--old);height:20px}.year button{padding:3px 12px}output{font-size:19px}#chart{display:block;width:100%;cursor:crosshair;touch-action:pan-y}#chart text{font:12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#425964}.summary{padding:13px 16px;background:var(--soft);border-radius:4px;font-size:15px}p{max-width:840px;margin:10px 0 15px}.summary p{margin:0}.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}.box{background:#edf0ea;padding:18px 22px;border-radius:7px}.box p{margin-bottom:3px}table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:right;padding:10px 8px;border-bottom:1px solid var(--line)}th{font-size:13px;color:var(--sub);font-weight:600}th:first-child,td:first-child{text-align:left}td.neg{background:#f6e8dc}td.pos{background:#e6efe9}#omit{width:100%;margin:3px 0 7px}.barrow{gap:8px;font-size:14px;margin:10px 0}.track{background:#d9e2df;flex:1;height:13px;border-radius:3px;overflow:hidden}.track i{display:block;height:100%;background:currentColor}.barrow strong{min-width:86px;text-align:right}.barrow span{min-width:65px}.big{margin:8px 0}.list{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}.list button{font-size:13px;padding:6px 11px}.list button.active{background:var(--ink);color:white}footer{border-top:1px solid var(--ink);padding:20px 0 42px}a{color:#006961;text-underline-offset:3px}footer a{display:inline-block;margin:5px 16px 4px 0}#alert{margin:10px 0 0}.legend{font-size:13px;color:var(--sub);gap:8px 16px}.legend i{display:inline-block;vertical-align:middle;width:22px;border-top:3px solid currentColor;margin-right:6px}.legend .young i{border-top-style:dashed}#rangeText{background:#f7eadf;padding:2px 6px}#readout{min-height:28px}.scroll{overflow-x:auto}input,button,select{outline-offset:3px}
+@media(max-width:680px){.cols{grid-template-columns:1fr;gap:16px}.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.actions label{min-width:0}.actions select{padding:9px 5px;font-size:13px}.metrics div{padding-left:6px;border-left-width:2px}.metrics b{font-size:clamp(15px,4.6vw,24px)}.metrics span{font-size:12px}.explore{padding:13px 10px}.eyebrow{font-size:10px}.year{gap:7px}.year button{padding:3px 9px}.box{padding:14px 12px}th,td{font-size:12px;padding:8px 4px}nav{padding:14px 0}.summary{font-size:14px;padding:10px}h1{font-size:34px}.intro{font-size:16px}section{margin:22px 0}.legend{font-size:12px}.small{font-size:13px}.metrics{margin-top:17px}#lang{font-size:14px}.actions select{width:100%;text-overflow:ellipsis}#series{font-size:12px}}
+</style></head><body>
+<header><nav><div class="eyebrow"><span class="en">POPULATION &nbsp; / &nbsp; WORLD</span><span class="zh">全球人口研究</span>　1950 – 2023</div><button id="lang">中文</button></nav>
+<h1 class="en">More deaths at 90 and over<br>than before age five?</h1><h1 class="zh">全球死亡人数对照<br>90 岁及以上超过 5 岁以下了吗？</h1>
+<p class="intro en">In the UN’s 2024 estimates, the lines crossed in 2021. The margin in 2023 was about 368,000. A second series for children changes the answer in 2022. Try switching the source, ages or sex below.</p>
+<p class="intro zh">按联合国 2024 版估计，两条线在 2021 年交叉，2023 年相差约 36.8 万人。换一套儿童死亡估计，2022 年的顺序就会反过来。可以切换数据来源、年龄和性别，检查这个结论。</p>
+</header>
+<main>
+<section class="explore"><div class="actions">
+<label><span class="en">Series</span><span class="zh">估计序列</span><select id="series"></select></label>
+<label><span class="en">Age comparison</span><span class="zh">年龄对照</span><select id="ages"></select></label>
+<label><span class="en">Time window</span><span class="zh">显示区间</span><select id="period"></select></label>
+<label><span class="en">Show</span><span class="zh">图形</span><select id="metric"></select></label>
+</div>
+<div class="metrics" aria-live="polite"><div class="old"><span id="oldLabel"></span><b id="older"></b></div><div class="young"><span id="youngLabel"></span><b id="younger"></b></div><div><span class="en">Older − younger</span><span class="zh">高龄组减低龄组</span><b id="gap"></b></div></div>
+<div class="year"><output id="now" for="yr"></output><button id="prev" aria-label="Previous year">−</button><input type="range" min="2010" max="2023" value="2023" id="yr" aria-label="Year"><button id="next" aria-label="Next year">+</button></div>
+<svg id="chart" role="img" xmlns="http://www.w3.org/2000/svg"></svg><div class="legend" id="key"></div>
+<div class="summary" id="alert"></div><p class="small en">Annual death counts, all causes. Ages are completed years. A larger count in an age group does not measure an individual’s chance of dying. World Population Prospects (WPP) covers 1950–2023 here. The UN IGME comparison is available for 1980–2023, both sexes together.</p>
+<p class="small zh">图中为全年全死因死亡人数，按周岁分组。人数不能用作个人死亡概率。人口展望（WPP）采用 1950 至 2023 年历史估计，联合国儿童死亡率估算小组（UN IGME）的对照覆盖 1980 至 2023 年，仅用男女合计。</p></section>
+<section><div class="eyebrow">01　 /　 <span class="en">SOURCE CHECK</span><span class="zh">来源对照</span></div>
+<h2 class="en">Three positive years, one reversal</h2><h2 class="zh">连续三年的正差，换表后有一年变号</h2>
+<div class="cols"><div>
+<p class="en">Keep ages 90+ fixed and replace only the under-five estimate. In 2021, 2022 and 2023 the estimate for ages 90+ falls inside the UN IGME 90% uncertainty interval for under-fives. This interval covers only one side of the comparison.</p>
+<p class="zh">固定 90 岁及以上估计，只替换 5 岁以下数据。2021、2022、2023 年的高龄组点估计都落在 UN IGME 儿童死亡数的 90% 不确定区间内。该区间只覆盖比较的一侧。</p>
+<p class="small en">The last column also excludes ages 100+. In 2023, ages 90–99 exceed under-fives by 124,442 within WPP. Using UN IGME for children changes that difference to −35,487.</p>
+<p class="small zh">末列还剔除了百岁及以上。2023 年，仅用 WPP 时，90 至 99 岁比 5 岁以下多 124,442 人。换用 UN IGME 的儿童数据后，差额为 −35,487 人。</p></div>
+<div class="scroll"><table id="audit"></table><p class="small en">Each cell shows older minus younger, in people. Shading marks the sign. The mixed comparison is a sensitivity check across releases.</p><p class="small zh">表内为高龄组减低龄组的人数。底色标出正负。混用两套估计只用于检查结论对数据来源的敏感性。</p></div></div></section>
+<section><div class="eyebrow">02　 /　 <span class="en">GEOGRAPHY</span><span class="zh">地区影响</span></div>
+<h2 class="en">Three places can each reverse the 2023 result</h2><h2 class="zh">三个地区，去掉任意一个都能改变 2023 年的结果</h2>
+<div class="cols"><div><p class="en">China, Japan and the United States each have a larger positive gap than the world as a whole. A negative gap elsewhere offsets much of that total. Select one of 237 countries or areas to subtract its two counts from the published world values.</p>
+<p class="zh">中国、日本和美国各自的正差额都大于全球合计差额，其他地区的负差额抵消了其中很大一部分。可以从 237 个国家或地区中选一个，从世界总表中减去它对应的两项人数。</p>
+<div class="list" id="quick"></div><p class="small en">The selection applies only to this panel. In 2023, 140 areas had a positive gap, 94 a negative gap and three were tied in the rounded data.</p><p class="small zh">选择仅作用于本栏。2023 年有 140 个地区为正，94 个为负，另有 3 个在取整数据中持平。</p></div>
+<div class="box"><label><span class="en">Leave out one place · WPP 2023</span><span class="zh">单独剔除一个地区 · WPP 2023</span><select id="omit"></select></label>
+<div class="barrow old"><span>90+</span><div class="track"><i id="bar1"></i></div><strong id="xo"></strong></div>
+<div class="barrow young"><span>0–4</span><div class="track"><i id="bar2"></i></div><strong id="xy"></strong></div>
+<div class="small en">Remaining world gap</div><div class="small zh">剩余地区合计差额</div><b class="big" id="rest"></b><div class="small" id="first"></div></div></div></section>
+<section><div class="eyebrow">03　 /　 <span class="en">POPULATION SIZE</span><span class="zh">人口规模</span></div>
+<h2 class="en">The population aged 90 and over grew by 86%</h2><h2 class="zh">90 岁及以上人口扩大了多少？</h2>
+<div class="cols"><div><p class="en">Between 2010 and 2023, the global 90+ population grew 86%. Deaths at those ages grew 76%. Deaths per 1,000 people in the group fell over that span, but rose slightly from 2019 to 2023.</p><p class="zh">2010 至 2023 年，全球 90 岁及以上年中人口增加约 86%，同年龄组全年死亡数增加约 76%。每千名年中人口对应的年度死亡数有所下降。改从 2019 年起算，这一数字略升。</p>
+<p class="small en">The pattern holds separately at 90–94, 95–99 and 100+. All three ratios fell from 2010 to 2023 and rose from 2019 to 2023. The comparison cannot identify causes.</p><p class="small zh">把高龄组再分成 90 至 94 岁、95 至 99 岁和百岁及以上，三个组的比值与 2010 年相比均下降，与 2019 年相比均上升。由此无法判断成因。</p></div>
+<div><table><thead><tr><th><span class="en">Year</span><span class="zh">年份</span></th><th><span class="en">90+ population</span><span class="zh">高龄人口</span></th><th><span class="en">Deaths</span><span class="zh">死亡人数</span></th><th><span class="en">Per 1,000</span><span class="zh">每千人</span></th></tr></thead><tbody>
+<tr><td>2010</td><td>12,506,180</td><td>2,955,421</td><td>236.3</td></tr><tr><td>2019</td><td>20,500,874</td><td>4,491,104</td><td>219.1</td></tr><tr><td>2023</td><td>23,295,856</td><td>5,193,088</td><td>222.9</td></tr></tbody></table></div></div></section>
+</main>
+<footer><b class="en">Sources and limits</b><b class="zh">数据来源与边界</b>
+<p class="en">Independent calculations from published population estimates. The UN series may draw on overlapping data and may be revised. Exact counts are shown for reproducibility. Different age widths, changes in population size and uncertainty in ages at death all affect the result. No projections are included.</p>
+<p class="zh">根据公开人口估计自行计算。各序列的底层资料可能重叠，今后也可能修订。展示到个位便于复算。年龄区间的宽度、人口规模的变化和死亡年龄估计误差都会影响结果。全篇不含预测。</p>
+<a href="https://population.un.org/wpp/">UN WPP 2024</a><a href="https://population.un.org/wpp/assets/Files/WPP2024_Methodology.pdf">WPP methodology</a><a href="https://data.unicef.org/resources/dataset/under-five-mortality-data/">UN IGME</a><a href="https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/data/UNICEF,CME,1.0/WORLD.CME_TMY0T4._T?format=csv">UNICEF CSV</a><a href="https://data.unicef.org/wp-content/uploads/2026/05/UNIGME-Child-Mortality-Report-2025.pdf">UN IGME report</a></footer>
+<script>
+const [groups,places]=__DATA__;
+const q=id=>document.getElementById(id),fmt=n=>n.toLocaleString('en-US'),sign=n=>(n>0?'+':n<0?'−':'')+fmt(Math.abs(n))
+let cn=location.hash==='#zh',T=(a,b)=>cn?b:a
+const opts=(id,items,val)=>{q(id).replaceChildren(...items.map(([k,a,b])=>new Option(T(a,b??a),k)));q(id).value=val}
+const text=(id,v)=>q(id).textContent=v
+const colors=['#006b63','#ae491e']
+let geo=Object.fromEntries(places.map(r=>[r[0],r])),display=new Intl.DisplayNames(['zh-CN'],{type:'region'})
+function nameAt(r){if(!cn)return r[1];try{let c=r[6],nm=display.of(c);return nm&&nm!==c?nm+' · '+r[1]:r[1]}catch{return r[1]}}
+function setup(){
+ const v=x=>q(x).value
+ document.documentElement.lang=cn?'zh-CN':'en'
+ text('lang',T('中文','English'))
+ q('prev').ariaLabel=T('Earlier year','上一年');q('next').ariaLabel=T('Later year','下一年');q('yr').ariaLabel=T('Choose a year','选择年份')
+ opts('series',[['total','WPP · both sexes','WPP · 男女合计'],['female','WPP · female','WPP · 女性'],['male','WPP · male','WPP · 男性'],['igme','WPP + UN IGME','WPP + UN IGME']],v('series')||'total')
+ opts('ages',[['main','90+  /  0–4'],['decade','90–99  /  0–4'],['equal','90–99  /  0–9']],v('ages')||'main')
+ opts('metric',[['pair','Annual counts','年度人数'],['diff','Difference','人数差额']],v('metric')||'pair')
+ opts('period',[['2010','2010 – 2023'],['2019','2019 – 2023'],['all','All shared years','全部重合年份']],v('period')||'2010')
+ opts('omit',[[0,'World, unchanged','保留全世界'],...places.slice().sort((a,b)=>a[1].localeCompare(b[1])).map(r=>[r[0],r[1],nameAt(r)])],v('omit')||'392')
+ q('quick').replaceChildren(...[156,392,840,566,0].map(i=>{let b=document.createElement('button');b.textContent=i===0?T('Reset','重置'):i===840?T('US','美国'):T(geo[i][1],nameAt(geo[i]).split(' · ')[0]);b.dataset.num=String(i);b.onclick=()=>{q('omit').value=i;omit()};return b}))
+ let table='<thead><tr><th>'+T('Year','年份')+'</th><th>WPP<br>90+</th><th>WPP × IGME<br>90+</th><th>WPP × IGME<br>90–99</th></tr></thead><tbody>'
+ for(let y=2019;y<=2023;y++){const a=groups.total[y],b=groups.igme[y];table+='<tr><td>'+y+'</td>'+[a[0]-a[2],b[0]-b[2],b[1]-b[2]].map(v=>'<td class="'+(v>0?'pos':'neg')+'">'+sign(v)+'</td>').join('')+'</tr>'}
+ q('audit').innerHTML=table+'</tbody>';plot();omit()
+}
+function omit(){
+ const i=+q('omit').value,[id,n,old,child,delta,year]=i?geo[i]:[0,'',0,0,367802,'2021']
+ const a=5193088-old,b=4825286-child,cap=Math.max(5193088,a,b)
+ text('xo',fmt(a));text('xy',fmt(b));q('bar1').style.width=100*a/cap+'%';q('bar2').style.width=100*b/cap+'%';text('rest',sign(delta))
+ q('rest').style.color=delta>0?colors[0]:colors[1];text('first',year?T('First positive annual gap in this selection • ','这一范围内首次出现正差的年份　')+year:T('No positive gap from 1950 through 2023.','1950 至 2023 年均未出现正差。'))
+ for(let b of q('quick').children)b.classList.toggle('active',+b.dataset.num===i)
+}
+let loc
+function plot(){
+ const id=q('series').value,ig=id==='igme',d=groups[id],yr=q('yr')
+ q('ages').options[2].disabled=ig
+ if(ig&&q('ages').value==='equal')q('ages').value='main'
+ const age=q('ages').value,f=+(age!=='main'),g=age==='equal'?3:2,one=f?'90–99':'90+',two=g===2?'0–4':'0–9'
+ const yrs=Object.keys(d).map(Number),lo=q('period').value==='all'?yrs[0]:+q('period').value
+ yr.min=lo;yr.value=Math.max(lo,+yr.value)
+ const selected=+yr.value,years=yrs.filter(y=>y>=lo),diff=q('metric').value==='diff',yes=yrs.filter(y=>d[y][f]>d[y][g]),old=d[selected][f],child=d[selected][g]
+ text('now',selected);text('older',fmt(old));text('younger',fmt(child));text('gap',sign(old-child))
+ text('oldLabel',T('Ages '+one,one+' 岁'));text('youngLabel',T('Ages '+two,two+' 岁'))
+ const small=q('chart').clientWidth<570,W=Math.max(220,q('chart').clientWidth),H=small?238:264,L=small?44:62,R=small?20:32,B=H-34,t=16,right=W-R
+ let vals=years.flatMap(y=>diff?[d[y][f]-d[y][g]]:[d[y][f],d[y][g]])
+ if(ig)for(let y of years)vals.push(...(diff?[d[y][f]-d[y][4],d[y][f]-d[y][5]]:[d[y][4],d[y][5]]))
+ let min=Math.min(...vals),max=Math.max(...vals)
+ if(diff){min=Math.min(0,min);max=Math.max(0,max)}
+ const step=[50000,100000,200000,250000,500000,1000000,2000000,2500000,5000000,10000000].find(v=>(max-min)/v<=5)
+ min=Math.floor(min/step)*step;max=Math.ceil(max/step)*step
+ const x=y=>L+(right-L)*(y-lo)/(2023-lo),v=n=>B-(B-t)*(n-min)/(max-min),path=(years,fun)=>years.map(y=>x(y).toFixed(2)+','+v(fun(y)).toFixed(2)).join(' ')
+ let svg=''
+ const ln=(x,y,x2,y2,color,width=1)=>'<line x1="'+x+'" y1="'+y+'" x2="'+x2+'" y2="'+y2+'" stroke="'+color+'" stroke-width="'+width+'"/>'
+ const tx=(x,y,msg,anchor)=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'">'+msg+'</text>'
+ for(let u=min;u<=max;u+=step){svg+=ln(L,v(u),right,v(u),u===0?'#5b7275':'#dee4e4',u===0?1.6:1)+tx(L-7,v(u)+4,u===0?0:(u/1e6).toString()+'M','end')}
+ let n=small?3:6
+ for(let m=0;m<=n;m++){let y=Math.round(lo+(2023-lo)*m/n);svg+=tx(x(y),B+21,y,'middle')}
+ if(ig)svg+='<polygon fill="#da8b4e" opacity=".20" points="'+path(years,y=>diff?d[y][f]-d[y][4]:d[y][4])+' '+path([...years].reverse(),y=>diff?d[y][f]-d[y][5]:d[y][5])+'"/>'
+ const lines=diff?[y=>d[y][f]-d[y][g]]:[y=>d[y][f],y=>d[y][g]]
+ svg+=ln(x(selected),t,x(selected),B,'#779399')
+ lines.forEach((fn,i)=>{let c=diff?'#203d54':colors[i];svg+='<polyline fill="none" stroke="'+c+'" stroke-width="2.9" stroke-linejoin="round" '+(i?'stroke-dasharray="7 4"':'')+' points="'+path(years,fn)+'"/><circle cx="'+x(selected)+'" cy="'+v(fn(selected))+'" r="5.1" fill="'+c+'" stroke="white" stroke-width="1.6"/>'})
+ q('chart').setAttribute('viewBox','0 0 '+W+' '+H);q('chart').innerHTML=svg;q('chart').setAttribute('aria-label',T('Annual deaths in millions. Selected year ','年度死亡人数，单位为百万。选择年份 ')+selected+' '+sign(old-child))
+ loc={lo,L,right};q('key').innerHTML='<span>'+T('M = million','M 表示百万人')+'</span>'+(diff?'<span><i></i>'+one+' − '+two+'</span>':'<span class="old"><i></i>WPP　'+one+'</span><span class="young"><i></i>'+(ig?'UN IGME':'WPP')+'　'+two+'</span>')+(ig?'<span id="rangeText">'+T('UN IGME interval only','仅儿童序列的区间')+'</span>':'')
+ let list=yes.length===0?T('No years with more deaths in the older group.','没有一年高龄组人数更多。'):T('Older group higher in ','高龄组人数更多的年份为 ')+(yes.length>2&&yes.at(-1)-yes[0]+1===yes.length?yes[0]+'–'+yes.at(-1):yes.join(cn?'、':', '))+(cn?'。':'.')
+ text('alert',yrs[0]+'–2023　'+list+(ig?T(' Under-five uncertainty interval for ',' 当年 5 岁以下死亡人数区间为 ')+(cn?'':selected+' · ')+fmt(d[selected][4])+' – '+fmt(d[selected][5]):''))
+}
+function choose(e){const x=e.clientX-q('chart').getBoundingClientRect().left;q('yr').value=Math.round(loc.lo+(x-loc.L)/(loc.right-loc.L)*(2023-loc.lo));plot()}
+q('chart').onclick=choose;q('chart').onpointermove=e=>{if(e.buttons===1)choose(e)}
+q('prev').onclick=()=>{q('yr').stepDown();plot()};q('next').onclick=()=>{q('yr').stepUp();plot()}
+for(let id of ['series','period','ages','metric'])q(id).onchange=plot
+q('yr').oninput=plot;q('omit').onchange=omit
+q('lang').onclick=()=>{cn=!cn;location.hash=cn?'zh':'en';setup()}
+window.onhashchange=()=>{cn=location.hash==='#zh';setup()};window.onresize=plot;setup()
+</script></body></html>

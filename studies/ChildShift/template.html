@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Child populations across 237 countries and areas · AI4Science</title>
+<style>
+*{box-sizing:border-box}html[lang=en] [lang=zh],html[lang=zh] [lang=en]{display:none}
+body{margin:0;color:#152641;background:#fffdf8;font:16px/1.55 system-ui,'PingFang SC',sans-serif}main{max-width:1000px;margin:auto;padding:24px 40px 45px}nav,.tools,.legend{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}nav{border-bottom:1px solid #566680;padding-bottom:14px;color:#324461;font-weight:600;letter-spacing:.04em;font-size:14px}button,select{font:inherit;color:#183055;padding:7px 13px;border:1px solid #657798;border-radius:5px;background:white;cursor:pointer}button:hover{background:#e3eafa}h1,h2{font-family:Georgia,'Songti SC',serif;font-weight:500;letter-spacing:-.04em;line-height:1.1;margin:24px 0 15px}h1{font-size:clamp(36px,5.2vw,56px);max-width:900px}h2{font-size:clamp(25px,3.2vw,34px)}html[lang=zh] h1,html[lang=zh] h2{line-height:1.28}
+p{margin:8px 0 18px;max-width:840px}.lead{font-size:19px}.panel{background:#eff3f9;border:1px solid #cfd9e6;padding:22px 26px 14px;border-radius:6px}.tools{justify-content:start;border-bottom:1px solid #b8c7dc;padding-bottom:16px}label{display:flex;align-items:center;gap:8px;font-size:15px}
+.numbers,.split{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:19px 0 8px}.numbers b{display:block;font:500 clamp(29px,4vw,42px) Georgia;color:#244e9c}.numbers span,.chartnote,small,footer{font-size:14px;color:#395174}.split{grid-template-columns:1fr 1fr;gap:36px}.split div{border-top:2px solid #26395b}.legend{font-size:14px}.pill{color:#943518}svg{width:100%;display:block;margin:4px 0;overflow:visible}#rule{margin:0 0 9px}.bridge{display:flex;gap:12px;align-items:center;flex-wrap:wrap;border-block:1px solid #a3aec0;padding:15px 0;margin-bottom:10px}.bridge strong{font-size:23px}.bridge span{font-size:13px;display:block}a{color:#244e9c}footer{margin-top:20px;border-top:1px solid #8b9ab5;padding-top:15px}
+@media(max-width:630px){main{padding:16px}.panel{padding:14px}.numbers{grid-template-columns:1fr 1fr;gap:12px}.numbers div:last-child{grid-column:1/-1}.split{grid-template-columns:1fr;gap:10px}.tools{gap:9px}.tools label{flex:1 1 100%;justify-content:space-between}.lead{font-size:17px}nav{font-size:12px}.bridge{gap:8px}.bridge strong{font-size:19px}.bridge span{font-size:11px}}
+</style></head><body><main>
+<nav>AI4Science　/　Population　03<button id="language">简体中文</button></nav>
+<h1 lang="en">The global child population grew. Most children lived where it shrank.</h1><h1 lang="zh">全球儿童人数增加，过半儿童却生活在儿童人数减少的地区</h1>
+<p class="lead" lang="en">From January 2018 to January 2023, the number of people under 15 worldwide rose by 8.47 million. Yet 1.12 billion of the 2.03 billion children in 2023 lived in the 114 countries and areas where that age group had shrunk.</p>
+<p class="lead" lang="zh">2018 年初至 2023 年初，全球 15 岁以下人口增加约 847 万。到 2023 年初，全球 20.28 亿儿童中有 11.21 亿生活在同期儿童人数减少的 114 个国家和地区。</p>
+<div class="panel"><div class="tools"><label><span lang="en">Date</span><span lang="zh">时点</span><select id="when"></select></label><label><span lang="en">Under age</span><span lang="zh">年龄低于</span><select id="age"><option>5</option><option>10</option><option selected>15</option><option>20</option></select></label><label><span lang="en">Years apart</span><span lang="zh">间隔年数</span><select id="span"><option>1</option><option>3</option><option selected>5</option><option>10</option></select></label><button id="reset"></button></div>
+<div class="numbers" aria-live="polite"><div><b id="share"></b><span lang="en">Population share in declining areas</span><span lang="zh">住在同龄组人数下降地区的比例</span></div><div><b id="areas"></b><span lang="en">Countries and areas in decline</span><span lang="zh">该年龄组人数减少的国家和地区</span></div><div><b id="change"></b><span lang="en">Worldwide change in the age group</span><span lang="zh">该年龄组全球净变化</span></div></div>
+<div class="legend"><strong id="title"></strong><span class="pill" id="first"></span></div><svg id="chart" role="img"></svg><p id="rule" class="chartnote"></p></div>
+<h2 lang="en">How a majority can coexist with growth</h2><h2 lang="zh">为什么全球总数仍在增长？</h2>
+<p id="calc"></p><div class="bridge" id="bridge"></div>
+<p class="chartnote" lang="en">The controls change the chart and breakdown. The headline and notes below use January 2018–2023 and ages 0–14. Group totals can differ slightly from the UN world row because of rounding.</p><p class="chartnote" lang="zh">选项只改变图表及分组计算。标题和下方说明均为 2018 至 2023 年年初的 0 至 14 岁组。地区加总和联合国全球行可能有轻微舍入差。</p>
+<div class="split"><div><h2 lang="en">Who changes the result?</h2><h2 lang="zh">哪些地区影响最大？</h2>
+<p lang="en">Remove China and the share falls from 55.29% to 49.28%. Remove India instead and it falls to 45.58%. Exclude both and it reaches 36.41%. These are the only two individual exclusions that take the January figure below half.</p><p lang="zh">从 55.29% 出发，仅剔除中国降至 49.28%，仅剔除印度降至 45.58%。同时剔除两者为 36.41%。逐一排除全部 237 个地区，只有这两个单项能使年初占比跌破一半。</p></div>
+<div><h2 lang="en">How much decline counts?</h2><h2 lang="zh">怎样算减少？</h2>
+<p lang="en">Count every drop and 55.29% qualify. Require a drop greater than 1% and the share is 51.79%. Above 2%, it is 45.68%. Comparing July with July gives 57.02% for any decline. The ten-year comparison falls below half at both dates.</p><p lang="zh">计入所有降幅，占比为 55.29%。要求降幅超过 1% 时占 51.79%，超过 2% 时占 45.68%。改比两年年中，计入所有降幅时占 57.02%。按十年变化计算，两个时点都不到一半。</p></div></div>
+<footer><p lang="en">Source · United Nations DESA, Population Division, <a href="https://population.un.org/wpp/">World Population Prospects 2024</a>. Estimated age-group totals for 1950–2023. Each share weights countries and areas by the group’s size at the end of the interval. The estimates compare populations of the same age range at different dates. They do not follow individual children, measure school enrolment or identify causes. No projections are used.</p>
+<p lang="zh">数据来自联合国经社部人口司<a href="https://population.un.org/wpp/">《世界人口展望》2024 版</a>。采用 1950 至 2023 年估计，用期末该年龄组人数加权。比较的是不同时点相同年龄范围的人数，无法追踪每个孩子，也不能据此推断入学人数或变化原因。未使用预测值。</p></footer>
+<script>
+const data=@@data@@, $=id=>document.getElementById(id)
+let cn=location.hash==='#zh'
+const t=(a,b)=>cn?b:a,txt=(id,v)=>$(id).textContent=v,pct=n=>(n*100).toFixed(2)+'%',val=n=>(n<0?'−':'+')+Math.abs(n/1e6).toFixed(2)+t('m',' 百万')
+function draw(){
+ let k=$('when').value||'january',age=+$('age').value,lag=+$('span').value
+ document.documentElement.lang=cn?'zh':'en';txt('language',t('简体中文','English'));txt('reset',t('Reset','复原'))
+ $('when').replaceChildren(new Option(t('1 January','1 月 1 日'),'january'),new Option(t('1 July','7 月 1 日'),'july'));$('when').value=k
+ const series=data[[k,age,lag].join('-')],[y,n,c,d,change,loss,gain,start]=series.at(-1)
+ txt('share',pct(c/d));txt('areas',n+' / 237');txt('change',val(change))
+ let first=series.find(r=>2*r[2]>r[3])?.[0]
+ txt('first',first?t('First above 50% in ','首次过半于 ')+first:t('Never above 50%','从未过半'))
+ txt('title',t('Share in declining areas · ages ','下降地区人口占比 · ')+ '0–'+(age-1)+t('',' 岁'))
+ txt('rule',t('By end year. In 2023 this group was ','按期末年份显示。2023 年该组占比 ')+pct(c/d)+t('. Using the same areas and starting populations gives ','。对同一批地区按期初人数加权为 ')+pct(start)+t('.','。'))
+ let W=Math.max(282,$('chart').clientWidth),H=W<550?180:238,L=36,R=W-14,U=12,B=H-28
+ let X=i=>L+i/(series.length-1)*(R-L),Y=f=>B-(B-U)*f
+ $('chart').setAttribute('viewBox','0 0 '+W+' '+H);$('chart').setAttribute('aria-label',$('rule').textContent)
+ let s='',line=series.map((r,i)=>X(i)+','+Y(r[2]/r[3])).join(' ')
+ s+='<polygon points="'+L+','+B+' '+line+' '+R+','+B+'" fill="#bfd4f4"/>'
+ for(const f of [0,.25,.5,.75,1])s+='<path d="M'+L+' '+Y(f)+' H'+R+'" stroke="'+(f===.5?'#a63a17':'#a9bace')+'" stroke-dasharray="'+(f===.5?'5 3':'0')+'"/><text x="0" y="'+(Y(f)+4)+'" font-size="11" fill="#394f70">'+f*100+'%</text>'
+ s+='<polyline points="'+line+'" stroke="#184f9a" fill="none" stroke-width="2.5"/><circle cx="'+R+'" cy="'+Y(c/d)+'" r="4" fill="#a63a17"/>'
+ for(const year of [series[0][0],1980,2000,2023])s+='<text x="'+X(year-series[0][0])+'" text-anchor="middle" y="'+(H-5)+'" font-size="12" fill="#394f70">'+year+'</text>'
+ $('chart').innerHTML=s
+ txt('calc',t('Between ','从 ')+(y-lag)+t(' and 2023, the age group shrank in ',' 年到 2023 年，该年龄组人数减少的地区有 ')+n+t(' areas. The gains elsewhere offset part or all of the loss.',' 个。其余地区的增长抵消了部分或全部降幅。'))
+ $('bridge').innerHTML=[loss,gain,loss+gain].map((x,i)=>'<div><strong style="color:'+(x<0?'#983a19':'#244e9c')+'">'+val(x)+'</strong><span>'+t(['Declining areas','Other areas','Net change'],['下降地区','其余地区','合计净变化'])[i]+'</span></div>').join('<b>→</b>')
+}
+for(const i of ['when','age','span'])$(i).onchange=draw
+$('language').onclick=()=>{cn=!cn;history.replaceState(null,'',cn?'#zh':'#en');draw()}
+$('reset').onclick=()=>{$('age').value='15';$('span').value='5';$('when').value='january';draw()};window.onresize=draw;draw()
+</script></body></html>
