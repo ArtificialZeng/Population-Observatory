@@ -1,0 +1,61 @@
+category,item,status,detail
+input,fertility22.csv,PASS,bytes=3812737 sha256=773c2a7a7303
+input,fertility24.csv,PASS,bytes=3933611 sha256=98834ee47643
+input,locations22.csv,PASS,bytes=3695 sha256=d5ac71a9050f
+input,locations24.csv,PASS,bytes=3708 sha256=219da4f5c2c6
+input,checkpoints.csv,PASS,bytes=348 sha256=358fb16ff8e8
+input,sources.csv,PASS,bytes=379 sha256=b1c32414d941
+input,weightbounds_witness.csv,PASS,bytes=995 sha256=c2455010b982
+input,historycert_witnesses.csv,PASS,bytes=3287 sha256=4efa7c9dac5d
+script,analyze_agevintages.py,PASS,exit=0
+script,analyze_cohortmatrix.py,PASS,exit=0
+script,analyze_denombreak.py,PASS,exit=0
+script,analyze_localtotals.py,PASS,exit=0
+script,analyze_nationflip.py,PASS,exit=0
+script,analyze_peakshift.py,PASS,exit=0
+script,analyze_ratefall.py,PASS,exit=0
+script,analyze_worldweight.py,PASS,exit=0
+script,build_birthshare.py,PASS,exit=0
+script,test_birthshare.py,PASS,exit=0
+script,prove_regioncert.py,PASS,exit=0
+script,verify_regioncert.py,PASS,exit=0
+script,build_historycase.py,PASS,exit=0
+script,verify_historycase.py,PASS,exit=0
+script,verify.py,PASS,exit=0
+output,regioncert_leaves.csv,PASS,rows=186 bytes=14423 identical
+output,regioncert_summary.csv,PASS,rows=1 bytes=264 identical
+output,regioncert_witness_check.csv,PASS,rows=14 bytes=1279 identical
+output,historycase_leaves_2016.csv,PASS,rows=128 bytes=9839 identical
+output,historycase_leaves_2017.csv,PASS,rows=122 bytes=9342 identical
+output,historycase_witness_check.csv,PASS,rows=22 bytes=1329 identical
+output,historycase_3y_pooled.csv,PASS,rows=3 bytes=369 identical
+output,agevintages_annual_long.csv,PASS,rows=144 bytes=15734 identical
+output,agevintages_summary.csv,PASS,rows=5 bytes=283 identical
+output,agevintages_windows.csv,PASS,rows=2556 bytes=295093 identical
+output,birthshare_summary.csv,PASS,rows=10 bytes=1537 identical
+output,BirthShare.html,PASS,bytes=541549 identical
+output,cohortmatrix_45bands.csv,PASS,rows=45 bytes=4767 identical
+output,cohortmatrix_9ages.csv,PASS,rows=54 bytes=5633 identical
+output,cohortmatrix_summary.csv,PASS,rows=6 bytes=262 identical
+output,denombreak_regions_top.csv,PASS,rows=80 bytes=8567 identical
+output,denombreak_summary.csv,PASS,rows=8 bytes=3196 identical
+output,localtotals_sensitivity.csv,PASS,rows=14 bytes=2333 identical
+output,localtotals_two_group_decomp.csv,PASS,rows=2 bytes=695 identical
+output,nationflip_end2023_156.csv,PASS,rows=146 bytes=18960 identical
+output,nationflip_region_flips.csv,PASS,rows=536 bytes=20071 identical
+output,nationflip_summary_by_span.csv,PASS,rows=12 bytes=664 identical
+output,peakshift_long.csv,PASS,rows=888 bytes=84375 identical
+output,peakshift_summary.csv,PASS,rows=12 bytes=2018 identical
+output,peakshift_windows.csv,PASS,rows=36 bytes=4739 identical
+output,ratefall_annual.csv,PASS,rows=74 bytes=6371 identical
+output,ratefall_summary.csv,PASS,rows=6 bytes=678 identical
+output,ratefall_windows.csv,PASS,rows=390 bytes=34833 identical
+output,worldweight_region_counterfactuals.csv,PASS,rows=474 bytes=64330 identical
+output,worldweight_summary.csv,PASS,rows=2 bytes=626 identical
+value,checkpoints.csv,PASS,2018=15230000 2023=9020000 persons
+value,birthshare_summary.csv,PASS,2018-23=0.2442pp ex156=-0.0924pp 2015-23=-0.1737pp 2022-23_births=61.97k
+value,agevintages_summary.csv,PASS,common_windows=2556
+value,worldweight_summary.csv,PASS,rows=2 max_abs_recon_err=6.51e-18
+value,denombreak_summary.csv,PASS,Tstar_end=13679.905k Tstar_start=13477.734k
+value,localtotals_sensitivity.csv,PASS,rows=14 hybrids=12 baselines=2 all_up=True
+value,historycase_3y_pooled.csv,PASS,rows=3 only_156_flips=True

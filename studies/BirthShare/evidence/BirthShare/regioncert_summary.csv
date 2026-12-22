@@ -1,0 +1,2 @@
+edition,window,age_group,k_forbidden_max,witness_k_valid,witness_check,total_leaves,proved_neg_leaves,gap_leaves,max_depth,m_usage,verdict
+WPP2024,2018-2023,15-19,13,14,PASS,186,186,0,15,m=0.7:6;m=0.8:14;m=0.9:78;m=1:79;only_U:5;only_V:4,PROVED_IMPOSSIBLE_LE_13

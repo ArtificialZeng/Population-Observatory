@@ -2,6 +2,15 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 母亲年龄与出生构成
+
+**本仓库共 6 个专题** · 两项研究均采用联合国人口估计。前者比较不同分母，后者拆分地区内部变化与地区之间的权重变化。
+
+| 研究 | 主要发现 | 证据 |
+| --- | --- | --- |
+| [出生数减少，占全球出生的比例却上升](studies/BirthShare/README.zh-CN.md) | 联合国估计显示，2018 至 2023 年，15 至 19 岁女性生育的孩子减少，但占全球出生总数的比例从 **8.95% 升至 9.20%**。 | [CSV](studies/BirthShare/evidence/BirthShare/birthshare_summary.csv) · [离线报告](https://github.com/ArtificialZeng/Population-Observatory/raw/refs/heads/main/studies/BirthShare/evidence/BirthShare/BirthShare.html) · [证据包 ZIP](https://github.com/ArtificialZeng/Population-Observatory/raw/refs/heads/main/studies/BirthShare/BirthShare-evidence.zip) |
+| [为什么全球平均生育年龄变化很小？](studies/BirthTiming/README.zh-CN.md) | 1950 至 2023 年，按出生数加权的母亲平均年龄估计只增加 **0.15 岁**。各地内部变化贡献约 +0.79 岁，出生地构成变化贡献约 −0.64 岁。 | [CSV](studies/BirthTiming/evidence/birthtilt_decomp_summary.csv) · [证据包 ZIP](https://github.com/ArtificialZeng/Population-Observatory/raw/refs/heads/main/studies/BirthTiming/BirthTiming-evidence.zip) |
+
 过半儿童生活在儿童人口减少的地区，这种情况最早出现在哪一年？换用另一版人口估计，答案相差九年。可以先看两版数据对 2012 年 7 月的估计。
 
 | 2012 年中 · 236 个地区 | 儿童占比 | 首次过半年份 |

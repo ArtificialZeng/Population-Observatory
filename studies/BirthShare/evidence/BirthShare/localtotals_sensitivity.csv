@@ -1,0 +1,15 @@
+metric,scenario,hypothetical_hybrid,china_2018_births_k,china_2023_births_k,china_2018_num_k,china_2023_num_k,world_2018_share,world_2023_share,delta_share,delta_pp,direction,note
+age_15_19,baseline_wpp2024,NO,15357.074,8899.882,322.778,196.071,0.08953199,0.09197433,+0.00244234,+0.2442,up,Pure WPP2024
+age_15_19,scale_both_nbs,YES,15230.000,9020.000,320.107,198.717,0.08959409,0.09191079,+0.00231670,+0.2317,up,"Both ends NBS total, WPP24 age share fixed"
+age_15_19,scale_2018_only_nbs,YES,15230.000,8899.882,320.107,196.071,0.08959409,0.09197433,+0.00238024,+0.2380,up,"Only 2018 NBS total, WPP24 age share fixed"
+age_15_19,scale_2023_only_nbs,YES,15357.074,9020.000,322.778,198.717,0.08953199,0.09191079,+0.00237880,+0.2379,up,"Only 2023 NBS total, WPP24 age share fixed"
+age_15_19,denom_only_both_nbs,YES,15230.000,9020.000,322.778,196.071,0.08961314,0.09189078,+0.00227764,+0.2278,up,"Both ends NBS denom only, WPP24 num fixed"
+age_15_19,denom_only_2018_nbs,YES,15230.000,8899.882,322.778,196.071,0.08961314,0.09197433,+0.00236119,+0.2361,up,"Only 2018 NBS denom only, WPP24 num fixed"
+age_15_19,denom_only_2023_nbs,YES,15357.074,9020.000,322.778,196.071,0.08953199,0.09189078,+0.00235879,+0.2359,up,"Only 2023 NBS denom only, WPP24 num fixed"
+age_10_19,baseline_wpp2024,NO,15357.074,8899.882,323.058,196.306,0.09221145,0.09460259,+0.00239114,+0.2391,up,Pure WPP2024
+age_10_19,scale_both_nbs,YES,15230.000,9020.000,320.385,198.955,0.09227596,0.09453669,+0.00226073,+0.2261,up,"Both ends NBS total, WPP24 age share fixed"
+age_10_19,scale_2018_only_nbs,YES,15230.000,8899.882,320.385,196.306,0.09227596,0.09460259,+0.00232663,+0.2327,up,"Only 2018 NBS total, WPP24 age share fixed"
+age_10_19,scale_2023_only_nbs,YES,15357.074,9020.000,323.058,198.955,0.09221145,0.09453669,+0.00232524,+0.2325,up,"Only 2023 NBS total, WPP24 age share fixed"
+age_10_19,denom_only_both_nbs,YES,15230.000,9020.000,323.058,196.306,0.09229502,0.09451665,+0.00222163,+0.2222,up,"Both ends NBS denom only, WPP24 num fixed"
+age_10_19,denom_only_2018_nbs,YES,15230.000,8899.882,323.058,196.306,0.09229502,0.09460259,+0.00230757,+0.2308,up,"Only 2018 NBS denom only, WPP24 num fixed"
+age_10_19,denom_only_2023_nbs,YES,15357.074,9020.000,323.058,196.306,0.09221145,0.09451665,+0.00230520,+0.2305,up,"Only 2023 NBS denom only, WPP24 num fixed"
