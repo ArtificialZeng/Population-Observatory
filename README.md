@@ -1,0 +1,39 @@
+# Population and demography
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
+
+When did most children live in places where the child population was shrinking? The answer moves by nine years when we change the vintage of the population estimates. Start with the two July readings for 2012.
+
+| July 2012 · 236 locations | Share of children | First year above half |
+| --- | ---: | ---: |
+| WPP 2022 | 50.70% | 2012 |
+| WPP 2024 | 49.05% | 2021 |
+
+The denominator is all children under 15 in the matched locations. The numerator counts those living where there were fewer under-15s than five years earlier. This is our calculation. Neither edition shows a three-year majority through 2021.
+
+## Children and population change
+
+| Study | Finding | Evidence |
+| --- | --- | --- |
+| [Population revisions](studies/NineYears/README.md) | The first July when most children lived in places with fewer under-15s than five years earlier moved from **2012 to 2021** between UN revisions. The 2012 crossing lasted one year. | [Data](studies/NineYears/timelines.csv) · [Offline report](https://github.com/ArtificialZeng/Population-Observatory/raw/refs/heads/main/studies/NineYears/NineYears.html) |
+| [Children by location](studies/ChildShift/README.md) | The global under-15 population grew by **8.47 million** from January 2018 to January 2023. At the end, **55.29%** lived in places where the count fell. | [Data](studies/ChildShift/trend.csv) · [Offline report](https://github.com/ArtificialZeng/Population-Observatory/raw/refs/heads/main/studies/ChildShift/ChildShift.html) |
+
+## Births and deaths
+
+| Study | Finding | Evidence |
+| --- | --- | --- |
+| [Birth estimates](studies/BirthRevisions/README.md) | Excluding China and India, the estimated 2012–21 change in annual births went from **+1.05 million to −0.71 million**. The world total fell in both editions. | [Data](studies/BirthRevisions/drivers.csv) · [Offline report](https://github.com/ArtificialZeng/Population-Observatory/raw/refs/heads/main/studies/BirthRevisions/BirthRevisions.html) |
+| [Annual deaths by age](studies/AgeCrossing/README.md) | In the UN’s 2024 estimates, annual deaths at ages 90+ first exceeded deaths under five in **2021**. Another child estimate changes the 2022 ordering. | [Data](studies/AgeCrossing/comparison.csv) · [Offline report](https://github.com/ArtificialZeng/Population-Observatory/raw/refs/heads/main/studies/AgeCrossing/AgeCrossing.html) |
+
+All four studies use [UN World Population Prospects](https://population.un.org/wpp/). They share source data. A change of vintage can revise historical estimates. Birth and death counts do not measure an individual’s risk.
+
+## Check the results
+
+Download the [repository ZIP](https://github.com/ArtificialZeng/Population-Observatory/archive/refs/heads/main.zip) and open the HTML files locally. Run the checks below from the extracted root with Python 3.10 or later. Each linked study gives the data versions, definitions and optional rebuild steps.
+
+~~~sh
+(cd studies/NineYears && python3 verify.py)
+(cd studies/ChildShift && python3 validate.py)
+(cd studies/AgeCrossing && python3 verify.py)
+(cd studies/BirthRevisions && python3 validate.py)
+~~~

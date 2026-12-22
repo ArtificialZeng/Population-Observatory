@@ -1,0 +1,6 @@
+name,url,sha256
+death.csv.gz,https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_DeathsBySingleAgeSex_Medium_1950-2023.csv.gz,3b397a01439b7e985be4b7ce285d57e4f648dcc641b351e780e53f7aa35e13fa
+mid.csv.gz,https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_PopulationByAge5GroupSex_Medium.csv.gz,a04d7d1486a5eb2832cc812d599448f0a71e8ac9e1e7e6fa4066673d6a2487cd
+un.csv.gz,https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz,286ac36bb1415e2e1ade03acfef0a29f0e4c087e2f78e38c48f50c5df89082bc
+under5.csv,"https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/data/UNICEF,CME,1.0/WORLD.CME_TMY0T4._T?format=csv",fccb5c121639af921ec902d7a2722a41c31a74b137e86b4514ac4847dc7d1ebd
+global.csv,"https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/data/UNICEF,CME,1.0/WORLD.._T?format=csv&labels=both",78e636a8e41274f6ef1759b4a6eea2456d63fdc77f5c1f054469be5585401f4b

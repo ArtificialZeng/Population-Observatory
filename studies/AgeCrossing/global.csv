@@ -1,0 +1,1087 @@
+REF_AREA,Geographic area,INDICATOR,Indicator,SEX,Sex,WEALTH_QUINTILE,Wealth Quintile,DATA_SOURCE,COUNTRY_NOTES,UNIT_MEASURE,Unit of measure,TIME_PERIOD,OBS_VALUE,REF_PERIOD,LOWER_BOUND,UPPER_BOUND,OBS_STATUS,Observation Status
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1990,5.13850980232232,,4.71878561234313,5.80763546391578,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1991,5.19042686431626,,4.78215440623565,5.79890223425991,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1992,5.05465741423982,,4.67789686291943,5.6016218242993,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1993,4.98681467353576,,4.63751786319126,5.49022833308737,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1994,5.05347714466314,,4.70161143300247,5.5710180407028,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1995,4.64807835065858,,4.3368972730649,5.10502659036182,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1996,4.61416870033593,,4.31096648309115,5.05703750311352,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1997,4.50527476757895,,4.21920383207191,4.92660967995306,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1998,4.5104347844452,,4.24032232402987,4.91193381789609,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1999,4.22973199120027,,3.97397135394107,4.60022331594616,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2000,4.09545988750304,,3.85046189983514,4.4371851608152,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2001,4.03591924847189,,3.79784591229528,4.34985301526647,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2002,3.94079099080403,,3.71049449674665,4.23020255051289,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2003,3.90142211628726,,3.67743252666299,4.17319389900545,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2004,3.96196005062075,,3.7364556314849,4.23027645712514,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2005,3.81961387294679,,3.60758043426728,4.07056777100171,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2006,3.69394460371882,,3.49338538908784,3.92949815135501,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2007,3.62963554526915,,3.4332618417937,3.86023688940435,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2008,3.65768773245256,,3.43749962559797,3.94393142498674,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2009,3.56400947616026,,3.36290628158443,3.81767290301747,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2010,3.49214954905848,,3.30006690676823,3.722835810643,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2011,3.43284605963958,,3.24517452209091,3.66974291611971,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2012,3.27424473282684,,3.08742137431683,3.51035231691773,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2013,3.19651023001896,,3.00877636776733,3.44128270062674,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2014,3.16236058592244,,2.97533113633734,3.4226793195556,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2015,3.12224004626172,,2.93275258392769,3.3967617654988,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2016,3.06560248351107,,2.87400277109106,3.36847178084381,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2017,3.0329875870745,,2.84132385289425,3.3603725678635,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2018,2.90688013516826,,2.71080332715085,3.25894808648944,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2019,2.8559802494353,,2.65056423738224,3.24226660271268,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2020,2.79264676325413,,2.58001309735271,3.21052235876216,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2021,2.82567408276019,,2.58759245167532,3.32433916588771,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2022,2.86429640762792,,2.60833310565121,3.45457202663823,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2023,2.77454135966071,,2.54959256762209,3.37564624726172,A,Normal value
+WORLD,World,CME_MRY10T14,Mortality rate age 10-14,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2024,2.69797657017348,,2.46529124456738,3.33612920168109,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1990,12.9323853123973,,12.4682937139985,13.7059371568121,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1991,12.9229512274853,,12.4867964055893,13.6443434458519,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1992,12.7719509385613,,12.3686186718545,13.4200660078192,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1993,12.6981686655749,,12.3181230851267,13.311260897012,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1994,13.5276918782169,,13.0971029832423,14.2037657168876,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1995,12.0750015441005,,11.7433745944287,12.6080786803179,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1996,11.9481667724785,,11.6240772209133,12.4639642306397,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1997,11.6637946713907,,11.3612996505094,12.1553188697294,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1998,11.6303664759964,,11.3390703514651,12.1056848308813,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",1999,11.0830104871847,,10.8055685197092,11.5193619688278,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2000,10.7063113914627,,10.4419898785508,11.1072518818242,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2001,10.5019105883887,,10.2504095970568,10.8742820001418,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2002,10.2360836577116,,9.99067896589049,10.5823524546346,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2003,10.0521697660726,,9.81843690495438,10.382331926155,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2004,10.0490532460349,,9.81140141258119,10.3735090559691,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2005,9.6732019297201,,9.45304844748209,9.97521580935646,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2006,9.36595977571997,,9.15935760682632,9.65268278602743,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2007,9.19050241411745,,8.98684289160035,9.47083304583231,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2008,9.17189227060133,,8.94591724175725,9.50369204489855,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2009,9.06126363929638,,8.8420480215102,9.38890142836924,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2010,8.81340866091962,,8.60828804585531,9.10568694377194,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2011,8.65283748516799,,8.44734817396077,8.95585976511468,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2012,8.37996376439454,,8.1761157810298,8.68514139675596,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2013,8.20427118951383,,7.99988559642536,8.52486054402742,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2014,8.1428187540965,,7.93507150934571,8.4852132851272,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2015,8.04091332584944,,7.83242891673907,8.40182671185656,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2016,7.92551167260902,,7.7158799622854,8.31603750099126,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2017,7.84296251924543,,7.63343808776479,8.26484239707385,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2018,7.57642763219391,,7.36485188657671,8.02422453392244,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2019,7.47599268116683,,7.25508953379946,7.96447738377634,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2020,7.28609573580663,,7.0591353832228,7.80834323285197,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2021,7.3344091637686,,7.08077195820201,7.93940877857331,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2022,7.43511106078276,,7.15245135895137,8.15483970778876,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2023,7.17932338900451,,6.93962417805221,7.8899115624031,A,Normal value
+WORLD,World,CME_MRY10T19,Mortality rate age 10-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_10,"Deaths per 1,000 children aged 10",2024,7.00047037906681,,6.74875211082694,7.74840851418835,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1990,7.83413127040056,,7.58482475448676,8.17284920285362,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1991,7.77286887056769,,7.54877470059752,8.08785643318233,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1992,7.75649997442578,,7.54836854359675,8.05080652281159,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1993,7.75000181480907,,7.55616202015179,8.02691199997805,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1994,8.5172564945845,,8.23321888299495,8.93598690288938,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1995,7.461605319589,,7.29429704404271,7.69997722271584,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1996,7.36799524518702,,7.20854516027203,7.59500287617904,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1997,7.1909169605497,,7.04407903381944,7.40025263360789,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1998,7.15219118345005,,7.00885809655484,7.35672547061259,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1999,6.88238915758016,,6.74849143010869,7.06997432476735,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2000,6.63803731953361,,6.51117886672623,6.81358310992955,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2001,6.49219330785281,,6.37212510260037,6.65844697055084,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2002,6.32019925117669,,6.20713598435652,6.47943543992465,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2003,6.17483830049532,,6.06616266903553,6.32862678899247,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2004,6.11130594542695,,6.0028220404188,6.26733857600204,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2005,5.87603223100069,,5.7758676015194,6.02326283865847,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2006,5.69304496472736,,5.59713898559564,5.83452085767499,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2007,5.5811243160484,,5.48479273207327,5.72254114090785,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2008,5.53444782004612,,5.43370376845938,5.68397043924451,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2009,5.51691650584208,,5.3999688777829,5.70802501210676,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2010,5.33990686521248,,5.23828709499704,5.49535780677542,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2011,5.23797257905692,,5.13116159199478,5.3970859112951,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2012,5.12249132179695,,5.01317407211254,5.28886526126539,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2013,5.0238196504011,,4.91194264940738,5.19869298840037,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2014,4.99625813798676,,4.87884869618744,5.18598220755978,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2015,4.93407865756382,,4.81289191012882,5.13146154158398,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2016,4.87485355225447,,4.74806706003438,5.08201332926762,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2017,4.82460790806865,,4.69209343128882,5.04272590693179,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2018,4.68316088437031,,4.5463074548224,4.91074602664451,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2019,4.63324488762133,,4.48477876548754,4.88321542546239,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2020,4.50603273027182,,4.35429223941549,4.75103448289506,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2021,4.52151139858231,,4.34997126743464,4.78983440097119,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2022,4.58394442871465,,4.37873062395433,4.91714823478915,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2023,4.41703728196971,,4.23275002002179,4.70020787982496,A,Normal value
+WORLD,World,CME_MRY15T19,Mortality rate age 15-19,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2024,4.31413323929348,,4.11775052364888,4.61265330675347,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1990,16.771280127804,,16.3074442469083,17.8010262105595,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1991,16.5599651735205,,16.1209146718832,17.4930460321487,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1992,16.6069099502579,,16.1779275476009,17.4684714131081,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1993,16.6336209571926,,16.2308349657591,17.3998062957872,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1994,18.5689322658683,,17.7230567009533,19.9842994147031,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1995,16.2148538821179,,15.8454152475901,16.8606281689086,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1996,16.1838763907164,,15.8282775197275,16.7900944031962,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1997,15.9906801118782,,15.6518419489332,16.546357740792,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1998,16.1727237661685,,15.8435149839002,16.7179018139064,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",1999,15.7898573954699,,15.4825482135894,16.2922977793219,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2000,15.264655540749,,14.978632645205,15.7233793060534,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2001,15.0075362101307,,14.7349617403552,15.4376124799606,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2002,14.6486496953073,,14.3912401589852,15.0532148923293,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2003,14.3519317130141,,14.1019186001309,14.7281963985368,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2004,14.2440028169352,,13.9939384514849,14.6105096525987,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2005,13.7390068661123,,13.5020514386393,14.0818610059069,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2006,13.3457364982786,,13.1207490324718,13.6708472875409,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2007,13.0404479547923,,12.8188014200486,13.3559833312305,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2008,12.8291974703523,,12.6098029149069,13.1504741859587,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2009,12.7815529372821,,12.471355093047,13.6796391121751,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2010,12.1923663830874,,11.9733449606721,12.5193473356601,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2011,11.9086015117236,,11.6819981031118,12.2474426926163,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2012,11.6663491835891,,11.4227041194006,12.0391265648908,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2013,11.4432675014249,,11.1674852343151,11.8914512749669,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2014,11.40495878076,,11.0950964814077,11.9732589008738,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2015,11.2831788272395,,10.9569037518779,11.8926618082542,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2016,11.2100617538472,,10.8719014371668,11.916380306154,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2017,11.1301635160534,,10.7833327935555,11.9850000217113,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2018,10.841286137515,,10.4924561798868,11.78268083671,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2019,10.7778414126199,,10.4172522229138,12.0846938774243,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2020,10.5067438382381,,10.1541697977886,11.6765491000525,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2021,10.5953733922755,,10.2249212082846,12.0327435829914,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2022,10.8356191267006,,10.3721556923407,13.0030656046679,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2023,10.5020990177553,,10.1356358566176,12.0693196008361,A,Normal value
+WORLD,World,CME_MRY15T24,Mortality rate age 15-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_15,"Deaths per 1,000 youths aged 15",2024,10.3572237649999,,9.95043702838542,12.1333585821517,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",1990,31.5437023377044,,31.0550654572601,32.0895343295951,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",1991,30.887937807386,,30.4149931907725,31.4470719528753,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",1992,30.9815243157826,,30.5128563632093,31.5388531518714,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",1993,30.5406910641909,,30.0890548447462,31.0829116645604,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",1994,29.8166725727146,,29.3756950752321,30.3213654151677,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",1995,29.0118437911227,,28.5794818839761,29.5149968206479,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",1996,28.6877458985181,,28.2524371016314,29.2009647046463,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",1997,27.7977894667997,,27.374309429823,28.3020094254595,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",1998,27.2971014385436,,26.8844131235024,27.8051770242646,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",1999,25.7391720345015,,25.3435122387462,26.202440728358,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2000,24.7418347385195,,24.3626566623351,25.1896644651943,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2001,23.6942853494602,,23.3314043217307,24.1355693083272,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2002,22.536311315032,,22.183852530719,22.9654206293941,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2003,21.3619137021988,,21.0232409527247,21.7751737132037,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2004,20.5266722301124,,20.2012284364324,20.9300878427423,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2005,19.0249924080671,,18.7184880808578,19.4011577661368,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2006,17.9709953004851,,17.6755528815578,18.3368670034205,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2007,16.969393438362,,16.681198294787,17.3228354102661,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2008,16.140071470812,,15.8578061276269,16.4907414483773,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2009,15.5123450320744,,15.2269692001854,15.8725908516025,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2010,14.4471690269062,,14.1633276337466,14.8105832468334,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2011,14.1502284126549,,13.7545817951193,14.8300444547493,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2012,13.1241396627289,,12.8397192040891,13.4871124306974,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2013,12.4076955780168,,12.1350222712718,12.77426039191,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2014,12.1946957500215,,11.9035600570076,12.6164069010318,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2015,11.7728465615392,,11.4656899108232,12.2583303666039,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2016,11.4625554660317,,11.1400702282591,12.0016098978063,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2017,11.2016463049944,,10.8621256165023,11.8385672082746,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2018,10.6745405746417,,10.3750786543331,11.1476877994237,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2019,10.6797506544341,,10.3660976369293,11.1836842300291,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2020,10.3526431186393,,10.026330227962,10.9097397285838,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2021,10.6600852857036,,10.2826323852215,11.3175282647932,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2022,10.9935994100192,,10.5501295197085,11.8591491550413,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2023,10.2641496125275,,9.82850317365517,11.0929982297439,A,Normal value
+WORLD,World,CME_MRY1T4,Child mortality rate (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_1,"Deaths per 1,000 children aged 1",2024,9.96348529837698,,9.50081169935268,10.9230143778237,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",1990,9.00771649083936,,8.43541090621791,10.0412371539272,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",1991,8.85593230347441,,8.3178394428179,9.80120321044698,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",1992,8.91959481276938,,8.41324779623098,9.77395996905622,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",1993,8.95300494697044,,8.46741328323376,9.72388380146283,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",1994,10.1380239213704,,9.21640864829408,11.5105770645111,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",1995,8.81905285421958,,8.38010598883974,9.46955744433894,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",1996,8.88131865918115,,8.46252842111024,9.49355640466974,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",1997,8.86349984267697,,8.47554971861733,9.42425092840006,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",1998,9.08551391524019,,8.71531661544731,9.62307744688877,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",1999,8.96919774721724,,8.61108522681226,9.47779914838386,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2000,8.68426469434913,,8.35001213661211,9.14394328140389,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2001,8.57098740937878,,8.25461645009471,8.99883462126557,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2002,8.38142270563872,,8.07893569629246,8.77915440515558,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2003,8.22789936062327,,7.94189177883042,8.59410186162969,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2004,8.18270387836973,,7.89538750818669,8.5406868119718,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2005,7.90945082307754,,7.63716985662966,8.24211148663673,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2006,7.69650810023741,,7.43549163681718,8.01824969101402,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2007,7.50118870542703,,7.24473780644727,7.81618413821441,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2008,7.33534674410345,,7.07615763446432,7.64978132319528,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2009,7.30493715983124,,6.96657643645979,8.16732223137974,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2010,6.88924745767025,,6.63145019611329,7.20656890849428,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2011,6.70575348554586,,6.43985922027399,7.03316990141621,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2012,6.57755131130301,,6.29540612756207,6.9388522243411,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2013,6.45186083627465,,6.14742943208215,6.86117436841294,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2014,6.44088094661856,,6.1111620752898,6.95731229455712,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2015,6.38058246544129,,6.03530604568911,6.92874448346925,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2016,6.36624270244523,,6.01343510022118,7.00542367764895,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2017,6.33612492641134,,5.98173223718244,7.10933613173034,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2018,6.18710043991269,,5.82938928554572,7.02657178664223,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2019,6.17319846522794,,5.81803401854412,7.36584094326115,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2020,6.02787290055002,,5.68288820624067,7.08238690303374,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2021,6.10144976836881,,5.74635744163653,7.41400751464213,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2022,6.28046399592986,,5.86984821286778,8.26338606666017,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2023,6.11205892793987,,5.77063669917945,7.56835207460675,A,Normal value
+WORLD,World,CME_MRY20T24,Mortality rate age 20-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_20,"Deaths per 1,000 youths aged 20",2024,6.06927418319845,,5.72059794656869,7.70553037451717,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1990,14.6685770910451,,14.320647841893,15.2883210808422,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1991,14.6896898921391,,14.3633231156266,15.2554928435917,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1992,14.101734023897,,13.786669970434,14.6261834001043,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1993,13.7599251312267,,13.4646900297159,14.2540754465347,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1994,13.5915864320382,,13.2926091527508,14.0982307625143,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1995,12.681930641579,,12.4260057360777,13.12402508144,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1996,12.5163008956606,,12.2670692338575,12.9494348306738,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1997,12.1864084541105,,11.9494069429768,12.599094665131,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1998,12.1756161539516,,11.9381313428879,12.5892991278648,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1999,11.4237067629444,,11.2107984195828,11.7829893110607,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2000,11.0716766699855,,10.8686152587335,11.4046244068692,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2001,10.8880861398376,,10.6903315705793,11.1965672477878,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2002,10.5479461198521,,10.3547232449143,10.8340079607426,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2003,10.321590326558,,10.1383284225815,10.5909949814324,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2004,10.3799312470305,,10.1944818923208,10.641851468646,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2005,9.84961846765708,,9.67537644608016,10.0923038427758,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2006,9.40974931434524,,9.24248483702241,9.64121397513091,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2007,9.13756257320075,,8.97454370411656,9.36423636345423,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2008,9.1520111254898,,8.96394306240035,9.43258933090046,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2009,8.83895029550785,,8.67197143065926,9.08869584385413,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2010,8.50938315329874,,8.34468769553893,8.73689674129072,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2011,8.33754791968932,,8.16044901263153,8.5912419238763,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2012,7.85268185499854,,7.68979621065242,8.08213668924214,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2013,7.59711239018512,,7.43375719671022,7.83616480177649,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2014,7.47201039843792,,7.30791438398696,7.73028909462844,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2015,7.3224984107606,,7.15682354299582,7.60062367284563,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2016,7.14761871111425,,6.97854686562692,7.44747049042196,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2017,7.04016073978586,,6.8669893499684,7.37019586219065,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2018,6.68335412993615,,6.50929713311134,7.02685918275136,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2019,6.55495549097274,,6.37189699103197,6.93281137552567,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2020,6.36573258279172,,6.1747120322211,6.777953007413,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2021,6.44715080811742,,6.2189363887296,6.94228489882031,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2022,6.57884436311817,,6.32193581533208,7.16158415383837,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2023,6.2873817658452,,6.06444991793104,6.88945300109404,A,Normal value
+WORLD,World,CME_MRY5T14,Mortality rate (children aged 5 to 14 years),_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2024,6.09657052655355,,5.86487637594965,6.7398367482056,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1990,31.193846403379,,30.6977942419942,32.4920325796667,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1991,31.0063943126361,,30.5221318318119,32.178456022496,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1992,30.4744577470776,,29.9964234848808,31.5539368305908,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1993,30.1646687093871,,29.7088255533836,31.1512698618631,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1994,31.9081374500643,,31.0795587795806,33.4603737584888,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1995,28.6911488714005,,28.2782892745913,29.5120579586011,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1996,28.4976150198126,,28.0947740811819,29.2938136119921,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1997,27.9822196066863,,27.6012996903076,28.726389131965,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1998,28.1514270433794,,27.767309934018,28.8984465126113,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1999,27.0331854576997,,26.6890035471057,27.6878047456192,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2000,26.1673268801086,,25.8391196068605,26.7668864137558,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2001,25.7322190029657,,25.4245247705149,26.2926262414378,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2002,25.0420826474448,,24.7446040481303,25.5664181322995,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2003,24.5253872800356,,24.2470283543577,25.0164115756968,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2004,24.4760822940434,,24.1967334633679,24.9545366393619,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2005,23.4533013580136,,23.1854566458279,23.8953763259108,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2006,22.6299057777598,,22.3703742179209,23.053187769496,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2007,22.0588526188236,,21.8037321823836,22.4744778558435,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2008,21.8637956378623,,21.593344937675,22.3183120792697,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2009,21.507527721678,,21.1722649221194,22.4346406403224,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2010,20.598000019287,,20.3428306944726,21.0176841454897,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2011,20.1468608956524,,19.8689211468324,20.6045167845973,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2012,19.4274189100396,,19.1552001095617,19.8893308232321,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2013,18.9534441022907,,18.6605961469263,19.4881260537774,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2014,18.7917512085943,,18.474874627609,19.4503944261067,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2015,18.5230561789693,,18.1866791918267,19.2286814090348,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2016,18.2775552178169,,17.9364256004518,19.0899476373173,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2017,18.0919661156262,,17.7668958949229,19.063151995359,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2018,17.4521841129702,,17.1252223713779,18.5075490749323,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2019,17.2621486328441,,16.9293983420688,18.676479754579,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2020,16.8055932994398,,16.4810959623468,18.1337637243114,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2021,16.9742142302646,,16.643210587189,18.6047215276273,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2022,17.3431776380062,,16.9415035165726,19.6950332203144,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2023,16.7234500777332,,16.4316565549889,18.5459574682595,A,Normal value
+WORLD,World,CME_MRY5T24,Mortality rate age 5-24,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2024,16.3906507464109,,16.0713993819257,18.4193932407189,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1990,9.57929056720162,,9.32414023555294,9.85587962704157,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1991,9.54882550826362,,9.31483729324117,9.81331323961628,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1992,9.0930388056743,,8.87650313922639,9.34682256786993,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1993,8.81707959961592,,8.61752388241971,9.05582848948676,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1994,8.58147557807626,,8.39630304175915,8.80145104242227,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1995,8.07136864477826,,7.90232161166144,8.27854517029164,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1996,7.93876298701883,,7.77707459409605,8.14126513281146,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1997,7.7158959177189,,7.56465220796286,7.90798880049427,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1998,7.69991131734931,,7.54934750112449,7.89477502559045,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",1999,7.22453260843945,,7.09174063533931,7.39378402264158,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2000,7.00490509029564,,6.87898158630262,7.16786682862475,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2001,6.87993374840913,,6.76005944803673,7.03854737018558,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2002,6.633295560432,,6.51795460298969,6.78585029784621,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2003,6.44531410125169,,6.33514077803469,6.59120103525335,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2004,6.44350008633798,,6.33249721613927,6.59076469054141,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2005,6.0531251956824,,5.95278290894443,6.18608693925715,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2006,5.73699685921601,,5.64116354418391,5.86416643182772,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2007,5.52799162281972,,5.4352693499147,5.65219353274493,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2008,5.51449368895399,,5.40785088716185,5.65679452704697,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2009,5.29380800122896,,5.19558029086537,5.42716486896472,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2010,5.03481593443523,,4.94003926368698,5.15916940968957,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2011,4.92159694472863,,4.81647047886693,5.06162851417942,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2012,4.59347729099713,,4.49957032430338,4.71749377867723,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2013,4.41471383811233,,4.31946709485456,4.53783649889566,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2014,4.32332171470624,,4.22472524372266,4.45129635300248,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2015,4.21341365333887,,4.11039748692965,4.34654276191063,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2016,4.09456854711008,,3.98724513730284,4.23052546378918,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2017,4.01936383332581,,3.90657350231844,4.15994796515381,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2018,3.78748375606061,,3.67494213692733,3.92366845889257,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2019,3.70956969933252,,3.59043512642685,3.85134021798545,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2020,3.58309213017734,,3.45779240806952,3.72626273201813,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2021,3.63173883566061,,3.48607197821627,3.78909950529051,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2022,3.72521808426661,,3.55610064847024,3.90000131821219,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2023,3.52261404454524,,3.36462610952018,3.68118388955647,A,Normal value
+WORLD,World,CME_MRY5T9,Mortality rate age 5-9,_T,Total,_T,Total,UN_IGME,,D_PER_1000_5,"Deaths per 1,000 children aged 5",2024,3.40778808879986,,3.24338641566241,3.56988548028324,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,1990,0.402500456822382,,0.391537183544628,0.414405845189818,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,1991,0.392257970547504,,0.382148833971653,0.403312280882919,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,1992,0.39337366235474,,0.383079348738864,0.403998632414205,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,1993,0.393929790809144,,0.383760779273606,0.40442459940376,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,1994,0.396007865725357,,0.385998324398244,0.406652471698591,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,1995,0.397971709426368,,0.387986606567341,0.408498616511069,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,1996,0.395077212787729,,0.385249611378073,0.40525515801538,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,1997,0.39647326884449,,0.386755814906386,0.406617954087933,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,1998,0.394768101897103,,0.385047801292493,0.404738867943183,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,1999,0.401858254080421,,0.391973406833179,0.411901635089625,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2000,0.406900475195812,,0.397062286718974,0.416925046869768,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2001,0.405978684981431,,0.396139653397339,0.41600840819678,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2002,0.409793512735346,,0.399848485370292,0.41967806225571,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2003,0.413202001232083,,0.403377211680251,0.423126701501001,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2004,0.414474096839832,,0.404758894417561,0.424387124894031,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2005,0.423018918779777,,0.413294040778584,0.432989315636517,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2006,0.42908258627416,,0.419407651441197,0.438995919137095,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2007,0.434388544060591,,0.424753614628336,0.444321619638097,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2008,0.43856673237098,,0.429077457581673,0.448393440517398,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2009,0.440626039412482,,0.431103993384961,0.450376959163887,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2010,0.446779116316077,,0.437171292837461,0.45659781824916,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2011,0.44430243168218,,0.432441194059299,0.454728292738751,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2012,0.455437985961903,,0.445839603984847,0.465317726254572,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2013,0.45764088206154,,0.448133425650429,0.467710980293285,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2014,0.455820769984786,,0.445879753194791,0.466068189961054,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2015,0.45822032922456,,0.447213428062444,0.468809798401439,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2016,0.460089122943708,,0.448142592818397,0.471351111959904,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2017,0.457752941257461,,0.444595065712967,0.469601436867579,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2018,0.46594871452344,,0.454201100726753,0.478103049013741,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2019,0.46491348635482,,0.452827830706663,0.478017169206587,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2020,0.465927673153248,,0.452563161609125,0.480243528261896,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2021,0.459365627225922,,0.444417389637066,0.475353771591909,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2022,0.45169349324282,,0.433276946365026,0.470457284257963,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2023,0.464148888262592,,0.44262123962228,0.48742451167376,A,Normal value
+WORLD,World,CME_PND,Neonatal deaths as a percentage of under-five deaths,_T,Total,_T,Total,UN_IGME,,PCNT,%,2024,0.467530858123549,,0.441637014423749,0.495242714718278,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2000,3130061,,2888679,3522913,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2001,3064270,,2841058,3420895,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2002,2994810,,2793891,3314809,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2003,2925704,,2742099,3217253,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2004,2862537,,2686947,3129643,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2005,2789900,,2625555,3039169,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2006,2727307,,2573560,2961774,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2007,2671807,,2527765,2892339,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2008,2630551,,2495658,2835950,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2009,2585214,,2461687,2775321,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2010,2530857,,2414080,2710866,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2011,2485856,,2376063,2660452,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2012,2465061,,2357037,2635439,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2013,2413552,,2310271,2582539,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2014,2357310,,2255235,2521088,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2015,2288895,,2192624,2448562,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2016,2230876,,2140085,2386660,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2017,2166560,,2077532,2316555,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2018,2105346,,2020316,2253238,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2019,2053580,,1970744,2199556,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2020,1995892,,1914320,2141615,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2021,1962672,,1881438,2111948,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2022,1934989,,1852912,2088799,A,Normal value
+WORLD,World,CME_SB,Stillbirths,_T,Total,_T,Total,UN_IGME,,STILLBIRTHS,Number of stillbirths,2023,1911070,,1828063,2069227,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2000,22.6139349842533,,20.906468015759,25.3801631249228,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2001,22.2061542934041,,20.6219378159624,24.726642393897,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2002,21.7079649148037,,20.2811317969781,23.9718848145193,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2003,21.1681309257635,,19.8660984820442,23.2285536982349,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2004,20.5855096238584,,19.3472108662491,22.4632177189611,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2005,19.9907125123015,,18.8352938675485,21.7379973289678,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2006,19.3698741084993,,18.297911341132,21.0001368072191,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2007,18.7873454909599,,17.7925090888598,20.3065723908369,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2008,18.2673916658601,,17.3468974428535,19.6656953228913,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2009,17.8071371848165,,16.9707165774527,19.0916070974552,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2010,17.3916439362239,,16.6024941462978,18.6056232748932,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2011,17.029536112062,,16.2896430685075,18.2038429710069,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2012,16.6444797528257,,15.9267038916261,17.7744534008249,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2013,16.4162901373897,,15.7248471659701,17.5455255145593,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2014,16.0121535622115,,15.3294323551408,17.1055948642725,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2015,15.6539783288939,,15.0054538666848,16.7276917346119,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2016,15.2080712377198,,14.5981788781199,16.2528053167886,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2017,14.901140018782,,14.2975816685611,15.9163559854139,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2018,14.8172598408705,,14.2273363836487,15.8416222968271,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2019,14.6357017832119,,14.0536315564693,15.6597714718743,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2020,14.6321893885462,,14.0425702785651,15.6837513916833,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2021,14.5261892751645,,13.9333318989016,15.6137664253592,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2022,14.4252405422535,,13.8218185106311,15.5540487681374,A,Normal value
+WORLD,World,CME_SBR,Stillbirth rate,_T,Total,_T,Total,UN_IGME,,SB_PER_1000_B,"Stillbirths per 1,000 total births",2023,14.287906897637,,13.6758045189511,15.4520767124032,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1990,5220443,,5059466,5400828,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1991,4998448,,4854593,5164325,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1992,4873738,,4731531,5029100,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1993,4770864,,4631845,4921716,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1994,4675533,,4543867,4822685,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1995,4579747,,4452328,4723047,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1996,4472920,,4350794,4609592,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1997,4366305,,4247611,4498523,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1998,4262160,,4146045,4390887,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1999,4163876,,4049831,4289955,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2000,4094729,,3983066,4216982,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2001,3974645,,3866686,4093409,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2002,3850828,,3745977,3966062,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2003,3731312,,3631849,3842701,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2004,3627990,,3532622,3736100,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2005,3524990,,3432450,3630821,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2006,3441435,,3352592,3544377,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2007,3365983,,3280296,3465307,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2008,3302718,,3219872,3401270,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2009,3240326,,3160222,3337404,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2010,3162467,,3084902,3256355,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2011,3090023,,3015711,3182481,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2012,3025245,,2952701,3117985,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2013,2939572,,2868192,3030779,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2014,2857070,,2786305,2948545,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2015,2793488,,2722767,2888012,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2016,2735251,,2666038,2832973,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2017,2659746,,2591063,2760491,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2018,2595079,,2523788,2701148,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2019,2526769,,2453944,2641280,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2020,2450965,,2373977,2574815,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2021,2402287,,2317345,2541717,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2022,2358911,,2261342,2520570,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2023,2313882,,2202891,2501878,A,Normal value
+WORLD,World,CME_TMM0,Neonatal deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2024,2271170,,2147726,2488377,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1990,3754287,,3598988,3910629,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1991,3784044,,3640901,3927346,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1992,3630086,,3495837,3767963,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1993,3545309,,3416887,3676276,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1994,3460634,,3335744,3587518,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1995,3380855,,3259848,3502672,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1996,3365832,,3247548,3484674,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1997,3277308,,3162841,3394948,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1998,3229507,,3120163,3344384,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1999,3077091,,2970563,3187313,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2000,2973146,,2869880,3081430,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2001,2921924,,2821684,3027833,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2002,2791627,,2695585,2895408,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2003,2673359,,2581043,2772796,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2004,2582640,,2492420,2678986,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2005,2430822,,2345285,2521854,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2006,2321556,,2239851,2409087,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2007,2228488,,2149973,2312693,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2008,2151851,,2076396,2234317,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2009,2097129,,2023163,2176915,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2010,2016912,,1944960,2096059,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2011,1994133,,1917766,2086589,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2012,1866033,,1796613,1943058,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2013,1801729,,1735041,1875413,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2014,1758421,,1691376,1833725,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2015,1696083,,1627885,1776437,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2016,1646430,,1576102,1730520,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2017,1613834,,1542229,1706686,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2018,1520084,,1450797,1604365,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2019,1483210,,1411580,1568135,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2020,1441565,,1366040,1534652,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2021,1455619,,1369736,1561523,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2022,1474779,,1375447,1605132,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2023,1385585,,1272977,1527357,A,Normal value
+WORLD,World,CME_TMM1T11,Deaths age 1-11 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2024,1348576,,1219586,1513330,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1990,7749587,,7570002,7934254,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1991,7744309,,7576228,7920525,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1992,7515851,,7361762,7687470,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1993,7340086,,7188437,7503649,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1994,7131134,,6984984,7286465,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1995,6927973,,6785343,7078148,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1996,6848715,,6711294,6998191,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1997,6646556,,6511058,6792529,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1998,6534457,,6403841,6678658,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1999,6197678,,6071533,6335957,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2000,5968491,,5846018,6103790,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2001,5815635,,5694800,5948573,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2002,5546168,,5431345,5677406,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2003,5298925,,5184641,5425435,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2004,5125247,,5013437,5248373,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2005,4807947,,4703324,4925559,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2006,4579014,,4479134,4693747,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2007,4382801,,4285989,4492982,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2008,4227990,,4134226,4336610,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2009,4113588,,4020949,4221106,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2010,3915901,,3824401,4025810,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2011,3864751,,3753586,4029408,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2012,3617251,,3527858,3726808,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2013,3483744,,3396196,3589124,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2014,3410898,,3320608,3526620,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2015,3302898,,3207801,3434562,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2016,3209795,,3112044,3356079,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2017,3150694,,3045797,3319621,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2018,2974373,,2881011,3107870,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2019,2908154,,2812878,3042270,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2020,2809433,,2707175,2955765,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2021,2827288,,2713612,2996613,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2022,2863460,,2731134,3074021,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2023,2671333,,2532395,2890965,A,Normal value
+WORLD,World,CME_TMM1T59,Deaths age 1-59 months,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2024,2586627,,2432733,2836350,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1990,8974730,,8845791,9122531,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1991,8782492,,8664206,8920321,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1992,8503824,,8395895,8631517,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1993,8316173,,8212919,8438580,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1994,8136167,,8036458,8250569,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1995,7960602,,7862093,8073914,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1996,7838752,,7741904,7952919,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1997,7643613,,7548551,7755316,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1998,7491667,,7398239,7602278,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1999,7240967,,7148321,7348248,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2000,7067875,,6976609,7173720,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2001,6896569,,6806573,7002593,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2002,6642455,,6553805,6748223,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2003,6404671,,6318192,6508528,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2004,6210630,,6125289,6315094,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2005,5955812,,5873449,6057836,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2006,5762991,,5681775,5863502,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2007,5594471,,5513930,5693668,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2008,5454569,,5375563,5553454,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2009,5337455,,5259705,5437009,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2010,5179379,,5100882,5279072,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2011,5084156,,4997651,5198008,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2012,4891278,,4812204,4993182,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2013,4741301,,4663642,4842803,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2014,4615491,,4537003,4722450,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2015,4489571,,4409557,4603405,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2016,4381681,,4300257,4501510,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2017,4273580,,4189942,4405819,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2018,4115163,,4034513,4243383,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2019,4009979,,3925365,4145576,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2020,3892530,,3802613,4042199,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2021,3857906,,3758320,4029444,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2022,3833690,,3723950,4036000,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2023,3699467,,3587943,3915521,A,Normal value
+WORLD,World,CME_TMY0,Infant deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2024,3619746,,3500778,3865281,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1980,14431062,,14185121,14720574,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1981,14298213,,14058322,14580085,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1982,14214433,,13976507,14490004,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1983,14209621,,13974806,14482215,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1984,14019349,,13795014,14281367,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1985,13905669,,13686823,14162523,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1986,13732730,,13518672,13984965,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1987,13489540,,13282007,13733033,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1988,13643686,,13432867,13924388,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1989,13115235,,12927781,13332852,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1990,12970030,,12786825,13176429,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1991,12742757,,12571851,12941448,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1992,12389589,,12230637,12579187,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1993,12110950,,11958996,12292810,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1994,11806667,,11659262,11976840,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1995,11507720,,11363378,11674938,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1996,11321635,,11178998,11489154,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1997,11012861,,10872183,11178345,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1998,10796617,,10659187,10962262,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1999,10361554,,10226831,10519505,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2000,10063220,,9929936,10216593,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2001,9790280,,9660905,9942978,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2002,9396996,,9269838,9549300,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2003,9030237,,8906447,9180002,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2004,8753237,,8633650,8901809,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2005,8332937,,8217899,8478341,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2006,8020449,,7907249,8162112,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2007,7748784,,7636190,7887117,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2008,7530708,,7420462,7669066,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2009,7353914,,7242676,7493218,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2010,7078368,,6968133,7218801,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2011,6954774,,6823492,7150607,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2012,6642496,,6533270,6788216,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2013,6423316,,6315712,6568534,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2014,6267968,,6155374,6423924,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2015,6096386,,5979942,6268561,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2016,5945046,,5823644,6134165,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2017,5810440,,5683364,6024995,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2018,5569452,,5453853,5755335,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2019,5434923,,5314642,5628010,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2020,5260398,,5134010,5474458,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2021,5229575,,5087012,5476584,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2022,5222371,,5062712,5522242,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2023,4985215,,4826521,5298334,A,Normal value
+WORLD,World,CME_TMY0T4,Under-five deaths,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2024,4857797,,4688733,5209732,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1990,540402,,495946,610785,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1991,554131,,510349,619142,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1992,551246,,510006,610942,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1993,556126,,517112,612428,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1994,567914,,528580,625656,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1995,537685,,501639,590666,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1996,544025,,508042,596227,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1997,540096,,505728,590610,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1998,549179,,516235,598218,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1999,522702,,490991,568565,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2000,513040,,482280,555957,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2001,509016,,478925,548670,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2002,496095,,467035,532600,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2003,488682,,460600,522816,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2004,492749,,464745,526064,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2005,470402,,444252,501372,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2006,451619,,427076,480439,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2007,442607,,418628,470783,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2008,445634,,418377,480054,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2009,434461,,409841,465361,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2010,426825,,403238,455004,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2011,421243,,398144,450324,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2012,403833,,380782,433013,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2013,396428,,373130,426825,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2014,394813,,371368,427340,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2015,392136,,368290,426680,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2016,387454,,363160,425745,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2017,386651,,362127,428417,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2018,374717,,349403,420138,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2019,372672,,345681,423092,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2020,368898,,340693,424007,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2021,377379,,344932,443196,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2022,386633,,351146,464993,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2023,377772,,346181,458418,A,Normal value
+WORLD,World,CME_TMY10T14,Deaths aged 10 to 14,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2024,369301,,336751,456093,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1990,1350380,,1301251,1432402,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1991,1356433,,1309548,1433211,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1992,1350659,,1306602,1421158,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1993,1353916,,1311823,1421377,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1994,1434973,,1389325,1508090,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1995,1317838,,1280192,1378804,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1996,1327451,,1289685,1387394,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1997,1321246,,1285055,1379668,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1998,1343571,,1308218,1400839,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1999,1301443,,1267149,1354807,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2000,1277626,,1244822,1327295,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2001,1270393,,1238740,1317073,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2002,1249925,,1219103,1293262,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2003,1236661,,1207328,1277986,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2004,1244283,,1214572,1284764,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2005,1202797,,1175510,1240538,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2006,1166011,,1140519,1201587,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2007,1141557,,1116407,1176171,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2008,1135401,,1107227,1175965,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2009,1117385,,1090548,1158762,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2010,1081704,,1056357,1117646,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2011,1058980,,1033624,1096247,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2012,1025824,,1000609,1063521,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2013,1005679,,980428,1045381,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2014,1000934,,975100,1043659,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2015,992473,,966529,1037801,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2016,983354,,956860,1032329,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2017,979337,,952794,1033018,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2018,953537,,926442,1010726,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2019,948944,,920497,1012353,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2020,932793,,903080,1000771,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2021,946848,,913088,1026215,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2022,969223,,930971,1065758,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2023,945490,,912322,1039998,A,Normal value
+WORLD,World,CME_TMY10T19,Deaths aged 10 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2024,930663,,896019,1032244,A,Normal value
+WORLD,World,CME_ARR_10T19,Annual Rate of Reduction in Mortality Rate Age 10-19,_T,Total,_T,Total,UN_IGME,,PCNT,%,2024,1.5,2015-2024,,,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1990,809978,,784184,845339,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1991,802302,,779179,835087,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1992,799413,,777981,830128,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1993,797790,,777789,826500,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1994,867059,,839639,908225,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1995,780153,,762621,805118,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1996,783426,,766522,807751,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1997,781150,,765173,804054,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1998,794392,,778562,817420,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1999,778741,,763537,800120,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2000,764586,,749952,784896,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2001,761377,,747327,780981,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2002,753830,,740303,772849,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2003,747979,,734828,766675,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2004,751534,,738170,770828,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2005,732395,,719945,750875,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2006,714392,,702282,732215,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2007,698950,,686886,716722,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2008,689767,,677109,708479,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2009,682924,,668296,707654,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2010,654879,,642394,674052,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2011,637737,,624742,657244,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2012,621991,,608713,642188,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2013,609251,,595720,630499,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2014,606121,,591900,629281,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2015,600337,,585671,624445,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2016,595900,,580389,621340,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2017,592686,,576472,619800,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2018,578820,,561809,606980,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2019,576272,,557951,607691,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2020,563895,,544843,594730,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2021,569469,,548074,603696,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2022,582590,,556394,627501,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2023,567718,,544149,604076,A,Normal value
+WORLD,World,CME_TMY15T19,Deaths aged 15 to 19,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2024,561362,,535861,600281,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1990,1688498,,1642662,1790385,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1991,1680553,,1636402,1773989,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1992,1697619,,1654130,1786038,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1993,1708426,,1666914,1788124,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1994,1896030,,1806660,1987586,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1995,1682333,,1644212,1749046,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1996,1689871,,1653323,1752816,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1997,1684485,,1649920,1742185,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1998,1720833,,1686920,1778374,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1999,1697374,,1665622,1749955,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2000,1664759,,1635005,1713418,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2001,1665163,,1636280,1711553,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2002,1656588,,1628699,1701150,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2003,1653267,,1625688,1695485,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2004,1668645,,1640341,1710373,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2005,1634175,,1606889,1674277,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2006,1607208,,1580739,1645538,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2007,1583507,,1557277,1621558,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2008,1568820,,1542326,1607862,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2009,1572083,,1532416,1656576,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2010,1505784,,1478650,1546533,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2011,1472422,,1444004,1514791,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2012,1439362,,1408637,1486061,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2013,1406383,,1372078,1462137,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2014,1396057,,1357793,1466277,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2015,1375698,,1335838,1450737,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2016,1363658,,1322408,1450359,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2017,1355040,,1312708,1459673,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2018,1324173,,1281379,1438971,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2019,1320819,,1276994,1474167,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2020,1293639,,1250449,1436879,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2021,1311629,,1266038,1488481,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2022,1350503,,1292202,1578722,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2023,1319379,,1274374,1514977,A,Normal value
+WORLD,World,CME_TMY15T24,Deaths aged 15 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2024,1312997,,1262780,1534799,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1990,3995300,,3937258,4057997,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1991,3960265,,3903445,4027104,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1992,3885765,,3831006,3951799,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1993,3794777,,3742008,3857805,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1994,3670500,,3619450,3728086,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1995,3547118,,3497905,3603926,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1996,3482883,,3433395,3540128,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1997,3369248,,3320878,3425966,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1998,3304950,,3257720,3362047,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1999,3120587,,3075795,3172893,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2000,2995345,,2952076,3046081,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2001,2893711,,2851972,2943910,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2002,2754541,,2714215,2803456,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2003,2625566,,2586162,2672870,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2004,2542607,,2504393,2589450,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2005,2377125,,2340784,2421407,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2006,2257458,,2222292,2300954,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2007,2154313,,2119452,2196844,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2008,2076139,,2041535,2118729,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2009,2016459,,1980950,2061049,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2010,1898989,,1863413,1944530,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2011,1870618,,1820207,1956461,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2012,1751218,,1714573,1798941,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2013,1682015,,1646692,1728370,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2014,1652477,,1614555,1704990,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2015,1606815,,1566319,1670991,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2016,1563365,,1519388,1639012,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2017,1536860,,1489753,1625012,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2018,1454289,,1414763,1516510,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2019,1424944,,1384419,1488936,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2020,1367868,,1325978,1437390,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2021,1371669,,1324625,1451502,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2022,1388681,,1334045,1490865,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2023,1285748,,1233133,1385999,A,Normal value
+WORLD,World,CME_TMY1T4,Child deaths (aged 1-4 years),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2024,1238051,,1181960,1351751,A,Normal value
+WORLD,World,CME_ARR_SBR,Annual rate of reduction in stillbirth rate,_T,Total,_T,Total,UN_IGME,,PCNT,%,2023,2,2000-2023,1.6,2.4,,
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1990,878520,,821882,979223,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1991,878252,,824506,972002,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1992,898207,,846879,985402,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1993,910637,,861424,989880,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1994,1028971,,932390,1115647,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1995,902180,,857223,969002,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1996,906445,,863789,969180,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1997,903335,,863580,960794,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1998,926441,,888244,981916,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1999,918633,,881934,970720,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2000,900173,,865426,947952,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2001,903784,,870270,949119,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2002,902757,,870238,945829,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2003,905287,,873629,945717,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2004,917109,,884804,957550,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2005,901780,,870733,939949,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2006,892816,,862367,930314,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2007,884557,,854371,921754,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2008,879053,,847997,916889,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2009,889159,,846311,965592,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2010,850905,,818941,890303,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2011,834685,,801462,875473,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2012,817371,,782103,862328,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2013,797132,,759435,847747,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2014,789936,,749480,853700,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2015,775361,,733457,842380,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2016,767758,,725224,845213,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2017,762354,,719710,856112,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2018,745353,,701833,847469,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2019,744547,,702232,882866,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2020,729744,,687459,858180,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2021,742160,,698725,901703,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2022,767913,,717574,973065,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2023,751661,,710358,931838,A,Normal value
+WORLD,World,CME_TMY20T24,Deaths aged 20 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2024,751635,,708378,955309,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1990,1658006,,1620466,1724220,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1991,1687070,,1651604,1748567,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1992,1648641,,1613641,1706799,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1993,1637972,,1604495,1694239,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1994,1630608,,1597192,1687844,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1995,1557202,,1527194,1609167,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1996,1554640,,1525060,1606395,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1997,1519767,,1491162,1569954,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1998,1521054,,1491866,1572373,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1999,1427342,,1400703,1472180,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2000,1381387,,1355680,1423404,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2001,1355296,,1330306,1394425,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2002,1309544,,1285132,1345741,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2003,1278427,,1255204,1312396,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2004,1282721,,1259509,1315567,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2005,1214469,,1192833,1244607,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2006,1159996,,1139417,1188547,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2007,1128452,,1108500,1156367,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2008,1133358,,1110015,1167468,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2009,1098738,,1078262,1129405,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2010,1061987,,1041649,1090046,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2011,1045444,,1023439,1077082,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2012,991628,,971424,1020279,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2013,967403,,947071,997312,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2014,960699,,940068,993453,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2015,950127,,929100,985516,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2016,935456,,913929,973912,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2017,930328,,908128,973180,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2018,891840,,869261,936716,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2019,882251,,858192,932063,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2020,863154,,837713,917904,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2021,879648,,848626,945356,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2022,901627,,866076,979782,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2023,862626,,831420,943925,A,Normal value
+WORLD,World,CME_TMY5T14,Deaths (children aged 5-14),_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2024,835085,,802972,922799,A,Normal value
+WORLD,World,CME_ARR_U5MR,Annual rate of reduction in under-five mortality rate,_T,Total,_T,Total,UN_IGME,,PCNT,%,2024,1.5,2015-2024,0.8,1.9,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1990,3346504,,3294776,3479885,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1991,3367623,,3316216,3489565,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1992,3346260,,3295921,3461867,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1993,3346398,,3297282,3452964,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1994,3526638,,3437414,3640224,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1995,3239535,,3194273,3330112,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1996,3244511,,3200473,3333701,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1997,3204252,,3162385,3287776,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1998,3241887,,3199227,3327509,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1999,3124716,,3086131,3199050,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2000,3046146,,3008846,3115129,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2001,3020459,,2984733,3086061,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2002,2966132,,2931633,3027631,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2003,2931694,,2898848,2989541,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2004,2951366,,2917733,3008530,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2005,2848644,,2816805,2902196,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2006,2767204,,2735993,2818663,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2007,2711959,,2680903,2762737,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2008,2702178,,2668749,2758221,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2009,2670821,,2627941,2763419,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2010,2567771,,2535722,2620484,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2011,2517866,,2482922,2575522,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2012,2430990,,2396459,2489213,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2013,2373786,,2336959,2440922,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2014,2356756,,2317203,2439260,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2015,2325825,,2284218,2414193,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2016,2299114,,2257454,2400290,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2017,2285368,,2244874,2405644,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2018,2216013,,2175573,2346980,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2019,2203070,,2162958,2374504,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2020,2156793,,2116670,2323008,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2021,2191277,,2149588,2394073,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2022,2252130,,2199951,2513067,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2023,2182005,,2144406,2413659,A,Normal value
+WORLD,World,CME_TMY5T24,Deaths aged 5 to 24,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2024,2148082,,2107945,2408482,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1990,36.56216734361,,35.4341820813858,37.8263599351899,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1991,36.2780236267188,,35.2332177488785,37.4808959597966,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1992,35.8404553719418,,34.7930522573155,36.9842829425365,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1993,35.3390977073369,,34.3091727204314,36.4573863292444,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1994,34.7611308557448,,33.7816434941574,35.8555605643852,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1995,34.1225552346784,,33.1726352715017,35.1909499784349,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1996,33.454400285643,,32.5400904182366,34.4776252556616,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1997,32.7370374115921,,31.846343902989,33.7288452407934,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1998,31.9764062893647,,31.1048228793954,32.9422956120642,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1999,31.193252041335,,30.3385789694808,32.1381429709111,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2000,30.2944355875123,,29.4677508838529,31.1993100894823,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2001,29.4739087278518,,28.6733002918864,30.3553123248713,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2002,28.5469962330755,,27.7694114399523,29.4016504676917,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2003,27.5952044244996,,26.8591238363488,28.419162585049,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2004,26.6539916805072,,25.9531423463429,27.448709119694,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2005,25.7870018087459,,25.1098596881157,26.5616263294941,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2006,24.9401418649309,,24.2957988858724,25.6863825192604,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2007,24.137198402352,,23.5224505640074,24.8499024761823,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2008,23.37853201835,,22.7923165932032,24.0763282022407,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2009,22.7399388784275,,22.1774068662862,23.4214513040956,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2010,22.1283416614731,,21.5856208418122,22.7856251250865,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2011,21.5464614975158,,21.0279319975289,22.191610119508,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2012,20.7849412735309,,20.2863620590298,21.4224163475728,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2013,20.3343498943158,,19.8404131117993,20.9654751896136,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2014,19.7283116542713,,19.2397969199798,20.3598529746991,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2015,19.4165192139927,,18.9250009297636,20.0740670743304,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2016,18.9420077297948,,18.4625314073958,19.6193530964858,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2017,18.5737010537547,,18.093806837776,19.2776205132323,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2018,18.5437057745853,,18.0343482705737,19.3025878218957,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2019,18.2799719318089,,17.752858844446,19.109114314407,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2020,18.2376301894199,,17.6642952351913,19.1610408393456,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2021,18.0496459308294,,17.4111440702728,19.09789493254,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2022,17.8512741669633,,17.1126580642976,19.075336146943,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2023,17.5585209590517,,16.716254791225,18.9859452112694,A,Normal value
+WORLD,World,CME_MRM0,Neonatal mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2024,17.195127080039,,16.2598479290544,18.8407414428282,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1990,1117604,,1087669,1150014,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1991,1132939,,1105073,1164497,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1992,1097396,,1071231,1128226,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1993,1081847,,1057333,1111372,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1994,1062695,,1039760,1090150,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1995,1019517,,998124,1045800,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1996,1010615,,989993,1036541,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1997,979671,,960468,1004173,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1998,971875,,952809,996609,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,1999,904641,,887991,925930,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2000,868347,,852665,888631,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2001,846280,,831496,865856,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2002,813449,,799232,832217,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2003,789745,,776214,807685,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2004,789972,,776321,808075,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2005,744067,,731716,760452,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2006,708377,,696500,724132,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2007,685845,,674299,701275,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2008,687724,,674477,705662,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2009,664277,,651972,680974,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2010,635162,,623223,650941,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2011,624201,,610911,642050,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2012,587796,,575759,603697,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2013,570976,,558625,586937,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2014,565887,,552990,582716,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2015,557992,,544342,575683,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2016,548004,,533654,566300,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2017,543679,,528454,562775,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2018,517124,,501776,535759,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2019,509580,,493271,529098,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2020,494257,,476974,514077,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2021,502270,,482266,524197,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2022,514995,,491922,539521,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2023,484855,,463179,506833,A,Normal value
+WORLD,World,CME_TMY5T9,Deaths aged 5 to 9,_T,Total,_T,Total,UN_IGME,,D,Number of deaths,2024,465785,,443430,488207,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1990,28.4689984640324,,27.3574205668966,29.6074705818417,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1991,28.7979162939481,,27.7447957034417,29.8514662771396,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1992,28.4737857451615,,27.4707482618851,29.5146912237333,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1993,28.1452949324777,,27.1731157691167,29.1568038954448,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1994,27.595054146236,,26.6506332371899,28.5675126608957,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1995,27.0291592127473,,26.1112019108352,27.9563395706353,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1996,26.9067154090527,,26.0041109405247,27.8246059865197,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1997,26.2703719418667,,25.3917203327913,27.1813692597562,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1998,25.896526874313,,25.0625595442089,26.7903369866799,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1999,24.7025176251831,,23.8824669536651,25.5524713585745,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2000,23.6812196527105,,22.9000248628198,24.504217612954,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2001,23.0690078696363,,22.3144796937144,23.8756148284833,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2002,21.9771961745786,,21.2522870518816,22.7715194710756,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2003,20.9810930277518,,20.281147682053,21.7382862665892,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2004,20.1456809310686,,19.4688304793816,20.874314462232,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2005,18.8390870952831,,18.1990401372957,19.5258420751362,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2006,17.8549735898617,,17.2500934894791,18.5067195716521,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2007,16.9460604236366,,16.368507438236,17.5668295803746,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2008,16.1869605706076,,15.6393868487237,16.7881547558438,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2009,15.6084037877922,,15.0776976545727,16.1880403357346,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2010,14.8728297785385,,14.3588427352826,15.4434045043411,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2011,14.6387255598656,,14.0914973610356,15.3135433577013,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2012,13.5235909362036,,13.0368129886005,14.0815301147935,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2013,12.992755311705,,12.5255849004869,13.522731564171,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2014,12.6335517743456,,12.1594988994354,13.1791636422191,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2015,12.2955033674403,,11.8133374058435,12.885230202281,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2016,11.8941643152007,,11.3954805834041,12.5115168824117,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2017,11.6646948179308,,11.1541065390855,12.3428449125275,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2018,11.2685128246195,,10.7623425878425,11.9047236776442,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2019,11.1213299068271,,10.5947026939906,11.7721477331907,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2020,11.0687498654907,,10.4955226082745,11.7988199515615,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2021,11.4160370986557,,10.7582352527766,12.2649023694798,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2022,11.6624826472439,,10.8955924474453,12.707229834285,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2023,10.9960015893631,,10.1353463677202,12.1365998180848,A,Normal value
+WORLD,World,CME_MRM1T11,Mortality rate age 1-11 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2024,10.6677711609309,,9.69040473682274,11.9791905738319,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1990,59.1146831883348,,57.8144573529524,60.4906385520858,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1991,58.7963458538643,,57.5633299694436,60.1257019775118,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1992,58.573148775518,,57.3940846608453,59.886449336203,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1993,57.8264092392253,,56.6638852630501,59.0998329176407,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1994,56.5889340248459,,55.4615529202261,57.7930707707322,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1995,55.2568372589842,,54.1573391965442,56.4382075715499,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1996,54.8225682929521,,53.7417863198069,56.012934508941,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1997,53.3379031402118,,52.2863422522921,54.5001685303738,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1998,52.4867281918625,,51.4670454271406,53.6354522404208,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",1999,49.8058673088446,,48.8194032448358,50.9070905533481,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2000,47.8371375681761,,46.8826854113094,48.9057843211327,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2001,46.2166895639043,,45.2939830113723,47.264628128695,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2002,44.0182225547887,,43.1202799861188,45.0465516571591,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2003,41.8948104313139,,41.0114231407605,42.8748845039589,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2004,40.2588293718565,,39.4049858464456,41.2117763073092,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2005,37.5056660143875,,36.7080218023324,38.4169631516754,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2006,35.5050972438731,,34.7416967345844,36.3812150818045,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2007,33.6278894954396,,32.9025424403959,34.4742900651921,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2008,32.0657733409149,,31.3699180834744,32.8812594974257,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2009,30.8786258749103,,30.2008503529758,31.6853370604068,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2010,29.1051285197259,,28.4391825553769,29.9214291483732,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2011,28.5818126621782,,27.7593679622863,29.8175239961455,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2012,26.4702451027441,,25.824393264657,27.2743345881977,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2013,25.2392407370945,,24.6073280234006,26.0322698772109,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2014,24.6741852042368,,24.0210997527156,25.5420537242569,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2015,23.9235968544377,,23.2367385769231,24.8957542465537,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2016,23.2203822630473,,22.5171769780433,24.2749600567226,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2017,22.7356773373191,,21.9900477843832,23.9587886777515,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2018,21.8227672018989,,21.1383528301704,22.8332145293739,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2019,21.6823075309105,,20.9652145223199,22.7227625390279,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2020,21.306802167003,,20.5261962628314,22.4707517070805,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2021,21.9544264552629,,21.0674694124066,23.3208852854294,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2022,22.5278693949131,,21.4940435134572,24.2506132059654,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2023,21.1472865964378,,20.0563481667035,22.9336126780036,A,Normal value
+WORLD,World,CME_MRM1T59,Mortality rate 1-59 months,_T,Total,_T,Total,UN_IGME,,D_PER_1000_1M,"Deaths per 1,000 children aged 1 month",2024,20.5249682781794,,19.3246062960839,22.5648172014314,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1980,118.985081139335,,116.952817584092,121.407474122252,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1981,115.777743791352,,113.820864319283,118.093342172015,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1982,112.449024955505,,110.539887339111,114.675299042392,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1983,111.319325571332,,109.497428246367,113.458891286619,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1984,109.023776671484,,107.267526367234,111.084897218291,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1985,106.314028213107,,104.633800892692,108.302405983822,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1986,103.082491871411,,101.455170783744,105.017377614714,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1987,99.3940748491212,,97.8437899069835,101.22078292803,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1988,99.7937778814373,,98.2395966482531,101.948601955307,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1989,95.4226901874975,,94.0531703456513,97.034487660786,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1990,93.5154895927483,,92.194761757023,95.0308254506765,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1991,92.9413542565319,,91.6944522703165,94.3957969543579,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1992,92.3143158227767,,91.1294181952405,93.7357371013393,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1993,91.1219738203928,,89.9635868778351,92.5059223447527,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1994,89.3829695399659,,88.2551216154897,90.6925506653273,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1995,87.4938880121994,,86.3960440804727,88.7916153143353,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1996,86.4429124342356,,85.3447093088578,87.7513471425824,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1997,84.3288156212468,,83.2408293777404,85.6211097437634,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1998,82.7847975357647,,81.725590475455,84.069349336469,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1999,79.4455123780776,,78.4052023826634,80.677473290251,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2000,76.6823740729383,,75.6632984618851,77.8713815721583,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2001,74.3284118018462,,73.3325362602426,75.5116303577915,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2002,71.3086307544061,,70.3271196585621,72.478371910034,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2003,68.3339189976357,,67.3855613450436,69.4781851939632,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2004,65.8397625492193,,64.9295571535096,66.9732714025999,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2005,62.3255091457823,,61.4652062072251,63.4200107786351,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2006,59.5597369466135,,58.716055265503,60.6197935159586,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2007,56.9534048571878,,56.1241435046877,57.980169738943,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2008,54.6946546505211,,53.8826466630438,55.7080888192743,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2009,52.9163866882926,,52.1089937104565,53.9360617594647,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2010,50.5894219532135,,49.7977900952556,51.6105009535246,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2011,49.5124372336392,,48.5695213845935,50.9441769191434,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2012,46.7050038863185,,45.9298452548724,47.7413611499879,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2013,45.0603670791954,,44.2908682687865,46.1001485819325,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2014,43.9157168429837,,43.1180453330168,45.0382152381758,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2015,42.8756030904384,,42.0526211239863,44.1107737661689,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2016,41.7225493325267,,40.8661051641908,43.0446690304406,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2017,40.8870927169558,,39.9981619372897,42.4088586148235,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2018,39.9617980023049,,39.1227448671416,41.3224152902021,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2019,39.5659274896375,,38.6852934095761,41.0118638145259,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2020,39.155846777982,,38.2046329145351,40.8026343459282,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2021,39.6078027619603,,38.5156526783045,41.5434050789171,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2022,39.9769923889103,,38.7443676075954,42.3528942151285,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2023,38.334492480559,,37.1031641255817,40.8053498733052,A,Normal value
+WORLD,World,CME_MRY0T4,Under-five mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2024,37.3671659203614,,36.0459761247399,40.1733183763506,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1990,63.9902775216954,,63.0606567577723,65.0589360843215,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1991,64.0312084329549,,63.1804311968246,65.0259009629959,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1992,63.2937276698335,,62.4861953071579,64.2546724185815,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1993,62.489763312194,,61.7080815701116,63.4201799502455,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1994,61.3969497138321,,60.6383712797197,62.2763185279317,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1995,60.2294104692418,,59.4807485006246,61.0983678897894,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1996,59.4609676670292,,58.7198291779024,60.3322697521091,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1997,58.1473952043814,,57.4174096542225,59.0072273452834,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1998,57.0448552988612,,56.3282853682112,57.899168394871,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",1999,55.1252178081802,,54.4127658427055,55.9526350419801,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2000,53.2582460568201,,52.5617412496252,54.0678113569549,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2001,51.8629827650964,,51.1766678226422,52.671939629079,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2002,49.8968094712449,,49.227286541482,50.6993864980889,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2003,47.9973199011011,,47.3439330621869,48.7841538700535,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2004,46.262709799641,,45.6241699585044,47.0503345767593,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2005,44.1402853310279,,43.5293344309711,44.9076948382206,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2006,42.3498098804668,,41.7504636531085,43.0975480984478,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2007,40.6742284034049,,40.0849989151257,41.3994039099735,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2008,39.187065212978,,38.615344413705,39.9047110056539,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2009,37.9934085180954,,37.4345147345925,38.7124344163325,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2010,36.6720603811993,,36.1103830803287,37.3862653643514,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2011,35.869774320733,,35.2541717930536,36.6913794334038,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2012,34.0274451663183,,33.4723604998314,34.7526442269259,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2013,33.0629059734213,,32.5166824803252,33.7809585829904,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2014,32.1126247819121,,31.5626093993249,32.8702727239134,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2015,31.4732867040534,,30.909692659558,32.2821253312161,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2016,30.6108726925975,,30.0368565435704,31.4684872373023,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2017,30.0217393172539,,29.4290787169942,30.9733104632934,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2018,29.6032586128679,,29.0187158375326,30.5445795723418,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2019,29.1980042400948,,28.57554820388,30.2064471831672,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2020,29.1045122882045,,28.4257356758261,30.2543594008894,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2021,29.2596276019211,,28.4968906284055,30.591085980072,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2022,29.3055666390039,,28.4587986484525,30.8850082692619,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2023,28.3614490240423,,27.4995389350791,30.066510350052,A,Normal value
+WORLD,World,CME_MRY0,Infant mortality rate,_T,Total,_T,Total,UN_IGME,,D_PER_1000_B,"Deaths per 1,000 live births",2024,27.6794645601969,,26.7677034387114,29.5989714523383,A,Normal value
