@@ -2,6 +2,15 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## Maternal age and the share of births
+
+**6 studies in this collection** · Both studies use UN demographic estimates. The first changes the denominator, the second separates changes within and between locations.
+
+| Study | Finding | Evidence |
+| --- | --- | --- |
+| [Fewer births, a larger share of the global total](studies/BirthShare/README.md) | From 2018 to 2023, births to mothers aged 15–19 fell, yet their share of all births rose from **8.95% to 9.20%** in UN estimates. | [CSV](studies/BirthShare/evidence/BirthShare/birthshare_summary.csv) · [Offline report](https://github.com/ArtificialZeng/Population-Observatory/raw/refs/heads/main/studies/BirthShare/evidence/BirthShare/BirthShare.html) · [Evidence ZIP](https://github.com/ArtificialZeng/Population-Observatory/raw/refs/heads/main/studies/BirthShare/BirthShare-evidence.zip) |
+| [Why the global mean maternal age barely moved](studies/BirthTiming/README.md) | Between 1950 and 2023, estimated mean maternal age at birth rose only **0.15 years**. Changes within locations contributed +0.79 years and shifts in the geography of births contributed −0.64. | [CSV](studies/BirthTiming/evidence/birthtilt_decomp_summary.csv) · [Evidence ZIP](https://github.com/ArtificialZeng/Population-Observatory/raw/refs/heads/main/studies/BirthTiming/BirthTiming-evidence.zip) |
+
 When did most children live in places where the child population was shrinking? The answer moves by nine years when we change the vintage of the population estimates. Start with the two July readings for 2012.
 
 | July 2012 · 236 locations | Share of children | First year above half |

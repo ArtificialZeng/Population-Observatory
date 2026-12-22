@@ -1,0 +1,3 @@
+metric,china_w2018,china_w2023,delta_china_weight_pp,china_p2018,china_p2023,row_p2018,row_p2023,global_delta_pp,china_within_pp,row_within_pp,china_weight_shift_pp,only_wt_at_2018p_pp,only_wt_at_2023p_pp,recon_err,delta_china_num_k,delta_row_num_k,delta_world_num_k,delta_china_tot_k,delta_row_tot_k,delta_world_tot_k
+age_15_19,0.109433,0.067367,-4.2066,0.021018,0.022031,0.097951,0.097027,+0.2442,+0.0090,-0.0843,+0.3196,+0.3236,+0.3155,6.94e-18,-126.707,-286.806,-413.513,-6457.192,-1765.238,-8222.430
+age_10_19,0.109433,0.067367,-4.2066,0.021036,0.022057,0.100957,0.099843,+0.2391,+0.0090,-0.1016,+0.3317,+0.3362,+0.3272,-1.43e-17,-126.752,-315.556,-442.308,-6457.192,-1765.238,-8222.430

@@ -1,0 +1,537 @@
+metric,span,region_id,location,u2d_flips,u2d_unique,d2u_flips,d2u_unique
+age_15_19,1,50,Bangladesh,3,0,0,0
+age_15_19,1,76,Brazil,0,0,1,0
+age_15_19,1,100,Bulgaria,0,0,1,0
+age_15_19,1,104,Myanmar,0,0,1,0
+age_15_19,1,116,Cambodia,0,0,1,0
+age_15_19,1,156,China,12,10,8,6
+age_15_19,1,180,Democratic Republic of the Congo,0,0,1,0
+age_15_19,1,192,Cuba,0,0,1,0
+age_15_19,1,203,Czechia,0,0,1,0
+age_15_19,1,204,Benin,0,0,1,0
+age_15_19,1,231,Ethiopia,1,0,1,0
+age_15_19,1,250,France,0,0,1,0
+age_15_19,1,324,Guinea,0,0,1,0
+age_15_19,1,356,India,8,6,5,4
+age_15_19,1,360,Indonesia,2,0,2,0
+age_15_19,1,368,Iraq,0,0,1,0
+age_15_19,1,384,Côte d'Ivoire,0,0,1,0
+age_15_19,1,392,Japan,2,0,1,0
+age_15_19,1,408,Dem. People's Republic of Korea,0,0,1,0
+age_15_19,1,458,Malaysia,0,0,1,0
+age_15_19,1,484,Mexico,0,0,1,0
+age_15_19,1,566,Nigeria,1,0,1,0
+age_15_19,1,586,Pakistan,0,0,1,0
+age_15_19,1,608,Philippines,0,0,1,0
+age_15_19,1,642,Romania,0,0,1,0
+age_15_19,1,643,Russian Federation,2,0,0,0
+age_15_19,1,682,Saudi Arabia,0,0,1,0
+age_15_19,1,704,Viet Nam,1,0,0,0
+age_15_19,1,710,South Africa,0,0,1,0
+age_15_19,1,764,Thailand,0,0,1,0
+age_15_19,1,792,Türkiye,0,0,1,0
+age_15_19,1,800,Uganda,0,0,1,0
+age_15_19,1,804,Ukraine,2,0,0,0
+age_15_19,1,818,Egypt,0,0,1,0
+age_15_19,1,826,United Kingdom,0,0,1,0
+age_15_19,1,840,United States of America,1,0,0,0
+age_15_19,1,887,Yemen,0,0,1,0
+age_15_19,3,50,Bangladesh,1,0,0,0
+age_15_19,3,76,Brazil,1,0,1,1
+age_15_19,3,156,China,11,11,11,10
+age_15_19,3,180,Democratic Republic of the Congo,0,0,1,0
+age_15_19,3,250,France,0,0,1,0
+age_15_19,3,356,India,3,2,5,2
+age_15_19,3,360,Indonesia,0,0,3,0
+age_15_19,3,368,Iraq,0,0,1,0
+age_15_19,3,392,Japan,0,0,1,0
+age_15_19,3,484,Mexico,0,0,1,0
+age_15_19,3,586,Pakistan,0,0,1,0
+age_15_19,3,643,Russian Federation,2,1,3,0
+age_15_19,3,704,Viet Nam,1,0,0,0
+age_15_19,3,764,Thailand,0,0,1,0
+age_15_19,3,887,Yemen,0,0,1,0
+age_15_19,5,12,Algeria,0,0,1,0
+age_15_19,5,31,Azerbaijan,0,0,1,0
+age_15_19,5,50,Bangladesh,2,0,0,0
+age_15_19,5,76,Brazil,2,0,1,0
+age_15_19,5,156,China,8,7,8,5
+age_15_19,5,250,France,0,0,1,0
+age_15_19,5,276,Germany,0,0,1,0
+age_15_19,5,356,India,4,4,6,4
+age_15_19,5,360,Indonesia,1,0,1,0
+age_15_19,5,364,Iran (Islamic Republic of),1,0,2,0
+age_15_19,5,398,Kazakhstan,0,0,1,0
+age_15_19,5,408,Dem. People's Republic of Korea,0,0,1,0
+age_15_19,5,410,Republic of Korea,0,0,1,0
+age_15_19,5,458,Malaysia,0,0,1,0
+age_15_19,5,484,Mexico,0,0,1,0
+age_15_19,5,504,Morocco,0,0,1,0
+age_15_19,5,566,Nigeria,2,0,2,0
+age_15_19,5,586,Pakistan,0,0,2,0
+age_15_19,5,608,Philippines,0,0,2,0
+age_15_19,5,643,Russian Federation,1,0,1,0
+age_15_19,5,704,Viet Nam,1,0,1,0
+age_15_19,5,724,Spain,0,0,1,0
+age_15_19,5,729,Sudan,0,0,1,0
+age_15_19,5,764,Thailand,0,0,1,0
+age_15_19,5,792,Türkiye,0,0,1,0
+age_15_19,5,818,Egypt,0,0,3,0
+age_15_19,5,840,United States of America,1,0,3,0
+age_15_19,5,860,Uzbekistan,0,0,1,0
+age_15_19,10,50,Bangladesh,3,0,0,0
+age_15_19,10,76,Brazil,2,0,0,0
+age_15_19,10,156,China,7,5,6,5
+age_15_19,10,356,India,1,0,3,3
+age_15_19,10,360,Indonesia,0,0,2,1
+age_15_19,10,392,Japan,2,0,0,0
+age_15_19,10,566,Nigeria,2,0,0,0
+age_15_19,10,586,Pakistan,0,0,1,0
+age_15_19,10,643,Russian Federation,4,0,0,0
+age_15_19,10,840,United States of America,2,0,1,1
+age_15_19,20,76,Brazil,2,0,0,0
+age_15_19,20,156,China,3,2,0,0
+age_15_19,20,356,India,4,3,1,1
+age_15_19,all,4,Afghanistan,4,0,0,0
+age_15_19,all,8,Albania,1,0,0,0
+age_15_19,all,12,Algeria,0,0,8,0
+age_15_19,all,24,Angola,9,0,0,0
+age_15_19,all,31,Azerbaijan,3,0,2,0
+age_15_19,all,32,Argentina,4,0,0,0
+age_15_19,all,36,Australia,0,0,2,0
+age_15_19,all,40,Austria,0,0,1,0
+age_15_19,all,50,Bangladesh,58,0,1,0
+age_15_19,all,51,Armenia,1,0,0,0
+age_15_19,all,68,Bolivia (Plurinational State of),2,0,0,0
+age_15_19,all,70,Bosnia and Herzegovina,1,0,0,0
+age_15_19,all,76,Brazil,63,2,4,1
+age_15_19,all,100,Bulgaria,0,0,3,0
+age_15_19,all,104,Myanmar,3,0,1,0
+age_15_19,all,108,Burundi,1,0,1,0
+age_15_19,all,112,Belarus,2,0,0,0
+age_15_19,all,116,Cambodia,0,0,1,0
+age_15_19,all,120,Cameroon,3,0,0,0
+age_15_19,all,124,Canada,0,0,2,0
+age_15_19,all,140,Central African Republic,1,0,0,0
+age_15_19,all,144,Sri Lanka,3,0,1,0
+age_15_19,all,148,Chad,2,0,0,0
+age_15_19,all,152,Chile,0,0,1,0
+age_15_19,all,156,China,154,112,128,93
+age_15_19,all,158,"China, Taiwan Province of China",2,0,0,0
+age_15_19,all,170,Colombia,8,0,0,0
+age_15_19,all,178,Congo,1,0,0,0
+age_15_19,all,180,Democratic Republic of the Congo,4,0,5,0
+age_15_19,all,188,Costa Rica,1,0,0,0
+age_15_19,all,192,Cuba,0,0,8,0
+age_15_19,all,203,Czechia,0,0,3,0
+age_15_19,all,204,Benin,1,0,1,0
+age_15_19,all,208,Denmark,0,0,1,0
+age_15_19,all,214,Dominican Republic,2,0,0,0
+age_15_19,all,218,Ecuador,4,0,0,0
+age_15_19,all,222,El Salvador,1,0,0,0
+age_15_19,all,226,Equatorial Guinea,1,0,0,0
+age_15_19,all,231,Ethiopia,9,0,3,0
+age_15_19,all,250,France,0,0,8,0
+age_15_19,all,266,Gabon,1,0,0,0
+age_15_19,all,268,Georgia,2,0,0,0
+age_15_19,all,275,State of Palestine,0,0,1,0
+age_15_19,all,276,Germany,1,0,8,0
+age_15_19,all,288,Ghana,0,0,5,0
+age_15_19,all,320,Guatemala,3,0,0,0
+age_15_19,all,324,Guinea,3,0,1,0
+age_15_19,all,332,Haiti,1,0,0,0
+age_15_19,all,340,Honduras,3,0,0,0
+age_15_19,all,344,"China, Hong Kong SAR",1,0,0,0
+age_15_19,all,348,Hungary,0,0,2,0
+age_15_19,all,356,India,60,41,330,274
+age_15_19,all,360,Indonesia,4,0,62,3
+age_15_19,all,364,Iran (Islamic Republic of),6,0,8,0
+age_15_19,all,368,Iraq,1,0,8,0
+age_15_19,all,372,Ireland,1,0,0,0
+age_15_19,all,376,Israel,0,0,1,0
+age_15_19,all,380,Italy,3,0,2,0
+age_15_19,all,384,Côte d'Ivoire,3,0,1,0
+age_15_19,all,392,Japan,24,0,2,0
+age_15_19,all,398,Kazakhstan,4,0,2,0
+age_15_19,all,400,Jordan,0,0,1,0
+age_15_19,all,404,Kenya,4,0,0,0
+age_15_19,all,408,Dem. People's Republic of Korea,2,0,8,0
+age_15_19,all,410,Republic of Korea,5,0,2,0
+age_15_19,all,414,Kuwait,0,0,1,0
+age_15_19,all,418,Lao People's Democratic Republic,3,0,0,0
+age_15_19,all,426,Lesotho,1,0,0,0
+age_15_19,all,428,Latvia,1,0,0,0
+age_15_19,all,430,Liberia,1,0,0,0
+age_15_19,all,434,Libya,0,0,2,0
+age_15_19,all,440,Lithuania,1,0,0,0
+age_15_19,all,450,Madagascar,5,0,0,0
+age_15_19,all,454,Malawi,5,0,0,0
+age_15_19,all,458,Malaysia,0,0,12,0
+age_15_19,all,466,Mali,4,0,0,0
+age_15_19,all,478,Mauritania,1,0,0,0
+age_15_19,all,484,Mexico,6,0,9,0
+age_15_19,all,498,Republic of Moldova,2,0,0,0
+age_15_19,all,504,Morocco,0,0,10,0
+age_15_19,all,508,Mozambique,10,0,0,0
+age_15_19,all,512,Oman,0,0,1,0
+age_15_19,all,516,Namibia,1,0,0,0
+age_15_19,all,524,Nepal,9,0,0,0
+age_15_19,all,558,Nicaragua,2,0,0,0
+age_15_19,all,562,Niger,4,0,0,0
+age_15_19,all,566,Nigeria,20,0,7,0
+age_15_19,all,586,Pakistan,0,0,33,0
+age_15_19,all,591,Panama,1,0,0,0
+age_15_19,all,598,Papua New Guinea,1,0,0,0
+age_15_19,all,600,Paraguay,1,0,0,0
+age_15_19,all,604,Peru,6,0,0,0
+age_15_19,all,608,Philippines,2,0,8,0
+age_15_19,all,616,Poland,3,0,0,0
+age_15_19,all,620,Portugal,1,0,0,0
+age_15_19,all,624,Guinea-Bissau,1,0,0,0
+age_15_19,all,642,Romania,2,0,2,0
+age_15_19,all,643,Russian Federation,50,5,10,0
+age_15_19,all,646,Rwanda,0,0,3,0
+age_15_19,all,682,Saudi Arabia,0,0,8,0
+age_15_19,all,686,Senegal,0,0,2,0
+age_15_19,all,694,Sierra Leone,1,0,0,0
+age_15_19,all,704,Viet Nam,19,0,2,0
+age_15_19,all,706,Somalia,3,0,0,0
+age_15_19,all,710,South Africa,8,0,1,0
+age_15_19,all,716,Zimbabwe,3,0,0,0
+age_15_19,all,724,Spain,6,0,1,0
+age_15_19,all,729,Sudan,1,0,3,0
+age_15_19,all,748,Eswatini,1,0,0,0
+age_15_19,all,752,Sweden,0,0,1,0
+age_15_19,all,760,Syrian Arab Republic,0,0,3,0
+age_15_19,all,762,Tajikistan,2,0,0,0
+age_15_19,all,764,Thailand,8,0,8,0
+age_15_19,all,784,United Arab Emirates,0,0,1,0
+age_15_19,all,788,Tunisia,0,0,1,0
+age_15_19,all,792,Türkiye,0,0,18,0
+age_15_19,all,800,Uganda,6,0,1,0
+age_15_19,all,804,Ukraine,12,0,4,0
+age_15_19,all,818,Egypt,0,0,19,0
+age_15_19,all,826,United Kingdom,0,0,2,0
+age_15_19,all,834,United Republic of Tanzania,6,0,0,0
+age_15_19,all,840,United States of America,6,0,32,1
+age_15_19,all,854,Burkina Faso,3,0,0,0
+age_15_19,all,858,Uruguay,1,0,0,0
+age_15_19,all,860,Uzbekistan,2,0,9,0
+age_15_19,all,862,Venezuela (Bolivarian Republic of),6,0,0,0
+age_15_19,all,887,Yemen,2,0,3,0
+age_15_19,all,894,Zambia,3,0,0,0
+age_10_19,1,76,Brazil,1,0,1,1
+age_10_19,1,156,China,13,10,9,7
+age_10_19,1,170,Colombia,1,0,0,0
+age_10_19,1,180,Democratic Republic of the Congo,0,0,1,0
+age_10_19,1,204,Benin,0,0,1,0
+age_10_19,1,231,Ethiopia,1,0,1,0
+age_10_19,1,276,Germany,0,0,1,0
+age_10_19,1,324,Guinea,0,0,1,0
+age_10_19,1,356,India,6,4,4,3
+age_10_19,1,360,Indonesia,0,0,2,0
+age_10_19,1,364,Iran (Islamic Republic of),0,0,1,0
+age_10_19,1,392,Japan,1,0,0,0
+age_10_19,1,410,Republic of Korea,0,0,1,0
+age_10_19,1,454,Malawi,0,0,1,0
+age_10_19,1,566,Nigeria,1,0,0,0
+age_10_19,1,586,Pakistan,0,0,1,0
+age_10_19,1,608,Philippines,0,0,1,0
+age_10_19,1,642,Romania,0,0,1,0
+age_10_19,1,643,Russian Federation,1,0,0,0
+age_10_19,1,686,Senegal,0,0,1,0
+age_10_19,1,760,Syrian Arab Republic,0,0,1,0
+age_10_19,1,792,Türkiye,0,0,1,0
+age_10_19,1,818,Egypt,0,0,1,0
+age_10_19,1,840,United States of America,1,0,0,0
+age_10_19,1,887,Yemen,0,0,1,0
+age_10_19,3,50,Bangladesh,1,0,0,0
+age_10_19,3,156,China,10,10,10,9
+age_10_19,3,356,India,3,2,6,4
+age_10_19,3,360,Indonesia,0,0,1,0
+age_10_19,3,643,Russian Federation,0,0,1,0
+age_10_19,5,4,Afghanistan,1,0,0,0
+age_10_19,5,8,Albania,1,0,0,0
+age_10_19,5,12,Algeria,1,0,1,0
+age_10_19,5,24,Angola,1,0,0,0
+age_10_19,5,31,Azerbaijan,1,0,0,0
+age_10_19,5,32,Argentina,1,0,0,0
+age_10_19,5,50,Bangladesh,2,0,0,0
+age_10_19,5,51,Armenia,1,0,0,0
+age_10_19,5,68,Bolivia (Plurinational State of),1,0,0,0
+age_10_19,5,70,Bosnia and Herzegovina,1,0,0,0
+age_10_19,5,76,Brazil,5,1,0,0
+age_10_19,5,108,Burundi,1,0,0,0
+age_10_19,5,112,Belarus,1,0,0,0
+age_10_19,5,120,Cameroon,1,0,0,0
+age_10_19,5,124,Canada,1,0,1,0
+age_10_19,5,156,China,8,7,7,5
+age_10_19,5,170,Colombia,1,0,0,0
+age_10_19,5,188,Costa Rica,1,0,0,0
+age_10_19,5,214,Dominican Republic,1,0,0,0
+age_10_19,5,218,Ecuador,1,0,0,0
+age_10_19,5,222,El Salvador,1,0,0,0
+age_10_19,5,231,Ethiopia,1,0,0,0
+age_10_19,5,250,France,1,0,1,0
+age_10_19,5,268,Georgia,1,0,0,0
+age_10_19,5,276,Germany,0,0,1,0
+age_10_19,5,320,Guatemala,1,0,0,0
+age_10_19,5,324,Guinea,1,0,0,0
+age_10_19,5,332,Haiti,1,0,0,0
+age_10_19,5,340,Honduras,1,0,0,0
+age_10_19,5,356,India,4,3,4,4
+age_10_19,5,360,Indonesia,0,0,1,0
+age_10_19,5,364,Iran (Islamic Republic of),1,0,0,0
+age_10_19,5,392,Japan,2,0,0,0
+age_10_19,5,398,Kazakhstan,1,0,0,0
+age_10_19,5,404,Kenya,1,0,0,0
+age_10_19,5,410,Republic of Korea,1,0,0,0
+age_10_19,5,417,Kyrgyzstan,1,0,0,0
+age_10_19,5,418,Lao People's Democratic Republic,1,0,0,0
+age_10_19,5,426,Lesotho,1,0,0,0
+age_10_19,5,434,Libya,1,0,0,0
+age_10_19,5,450,Madagascar,1,0,0,0
+age_10_19,5,466,Mali,1,0,0,0
+age_10_19,5,496,Mongolia,1,0,0,0
+age_10_19,5,498,Republic of Moldova,1,0,0,0
+age_10_19,5,504,Morocco,1,0,0,0
+age_10_19,5,508,Mozambique,1,0,0,0
+age_10_19,5,524,Nepal,1,0,0,0
+age_10_19,5,562,Niger,1,0,0,0
+age_10_19,5,566,Nigeria,2,0,1,0
+age_10_19,5,586,Pakistan,0,0,1,0
+age_10_19,5,604,Peru,1,0,0,0
+age_10_19,5,616,Poland,1,0,1,0
+age_10_19,5,630,Puerto Rico,1,0,0,0
+age_10_19,5,642,Romania,0,0,1,0
+age_10_19,5,643,Russian Federation,4,1,0,0
+age_10_19,5,646,Rwanda,1,0,0,0
+age_10_19,5,704,Viet Nam,3,0,0,0
+age_10_19,5,710,South Africa,1,0,0,0
+age_10_19,5,716,Zimbabwe,1,0,0,0
+age_10_19,5,729,Sudan,1,0,1,0
+age_10_19,5,752,Sweden,1,0,0,0
+age_10_19,5,762,Tajikistan,1,0,0,0
+age_10_19,5,788,Tunisia,1,0,0,0
+age_10_19,5,795,Turkmenistan,1,0,0,0
+age_10_19,5,800,Uganda,1,0,0,0
+age_10_19,5,804,Ukraine,2,0,0,0
+age_10_19,5,818,Egypt,1,0,1,0
+age_10_19,5,826,United Kingdom,1,0,1,0
+age_10_19,5,834,United Republic of Tanzania,1,0,1,0
+age_10_19,5,840,United States of America,2,0,3,0
+age_10_19,5,854,Burkina Faso,1,0,0,0
+age_10_19,5,860,Uzbekistan,1,0,1,0
+age_10_19,5,862,Venezuela (Bolivarian Republic of),1,0,0,0
+age_10_19,5,894,Zambia,1,0,0,0
+age_10_19,10,50,Bangladesh,2,0,0,0
+age_10_19,10,76,Brazil,4,0,1,0
+age_10_19,10,156,China,7,4,6,4
+age_10_19,10,170,Colombia,1,0,0,0
+age_10_19,10,356,India,1,0,5,3
+age_10_19,10,360,Indonesia,0,0,3,1
+age_10_19,10,364,Iran (Islamic Republic of),1,0,1,0
+age_10_19,10,392,Japan,2,0,0,0
+age_10_19,10,398,Kazakhstan,1,0,0,0
+age_10_19,10,408,Dem. People's Republic of Korea,0,0,1,0
+age_10_19,10,410,Republic of Korea,0,0,1,0
+age_10_19,10,450,Madagascar,1,0,0,0
+age_10_19,10,504,Morocco,0,0,1,0
+age_10_19,10,508,Mozambique,1,0,0,0
+age_10_19,10,524,Nepal,1,0,0,0
+age_10_19,10,566,Nigeria,2,0,0,0
+age_10_19,10,586,Pakistan,0,0,2,0
+age_10_19,10,643,Russian Federation,2,0,0,0
+age_10_19,10,704,Viet Nam,1,0,1,0
+age_10_19,10,716,Zimbabwe,1,0,0,0
+age_10_19,10,804,Ukraine,1,0,0,0
+age_10_19,10,818,Egypt,0,0,1,0
+age_10_19,10,834,United Republic of Tanzania,1,0,0,0
+age_10_19,10,840,United States of America,0,0,1,0
+age_10_19,10,860,Uzbekistan,1,0,0,0
+age_10_19,20,50,Bangladesh,1,0,0,0
+age_10_19,20,76,Brazil,2,0,0,0
+age_10_19,20,156,China,5,2,0,0
+age_10_19,20,192,Cuba,0,0,1,0
+age_10_19,20,276,Germany,0,0,1,0
+age_10_19,20,356,India,4,2,2,1
+age_10_19,20,360,Indonesia,0,0,1,0
+age_10_19,20,364,Iran (Islamic Republic of),0,0,1,0
+age_10_19,20,368,Iraq,0,0,1,0
+age_10_19,20,392,Japan,1,0,0,0
+age_10_19,20,484,Mexico,0,0,1,0
+age_10_19,20,586,Pakistan,0,0,1,0
+age_10_19,20,608,Philippines,0,0,1,0
+age_10_19,20,643,Russian Federation,1,0,0,0
+age_10_19,20,682,Saudi Arabia,0,0,1,0
+age_10_19,20,704,Viet Nam,1,0,0,0
+age_10_19,20,792,Türkiye,0,0,1,0
+age_10_19,20,818,Egypt,0,0,1,0
+age_10_19,20,840,United States of America,0,0,1,0
+age_10_19,all,4,Afghanistan,6,0,0,0
+age_10_19,all,8,Albania,1,0,2,0
+age_10_19,all,12,Algeria,1,0,9,0
+age_10_19,all,24,Angola,11,0,0,0
+age_10_19,all,28,Antigua and Barbuda,0,0,1,0
+age_10_19,all,31,Azerbaijan,2,0,1,0
+age_10_19,all,32,Argentina,6,0,0,0
+age_10_19,all,36,Australia,1,0,3,0
+age_10_19,all,40,Austria,1,0,3,0
+age_10_19,all,48,Bahrain,0,0,1,0
+age_10_19,all,50,Bangladesh,61,0,0,0
+age_10_19,all,51,Armenia,1,0,1,0
+age_10_19,all,52,Barbados,0,0,1,0
+age_10_19,all,56,Belgium,1,0,2,0
+age_10_19,all,68,Bolivia (Plurinational State of),2,0,0,0
+age_10_19,all,70,Bosnia and Herzegovina,2,0,1,0
+age_10_19,all,76,Brazil,90,3,3,1
+age_10_19,all,84,Belize,0,0,1,0
+age_10_19,all,96,Brunei Darussalam,0,0,1,0
+age_10_19,all,100,Bulgaria,1,0,0,0
+age_10_19,all,104,Myanmar,4,0,0,0
+age_10_19,all,108,Burundi,2,0,3,0
+age_10_19,all,112,Belarus,5,0,1,0
+age_10_19,all,116,Cambodia,3,0,3,0
+age_10_19,all,120,Cameroon,5,0,0,0
+age_10_19,all,124,Canada,2,0,4,0
+age_10_19,all,140,Central African Republic,3,0,3,0
+age_10_19,all,144,Sri Lanka,0,0,2,0
+age_10_19,all,148,Chad,4,0,0,0
+age_10_19,all,152,Chile,1,0,3,0
+age_10_19,all,156,China,169,100,112,76
+age_10_19,all,158,"China, Taiwan Province of China",2,0,1,0
+age_10_19,all,170,Colombia,16,0,1,0
+age_10_19,all,174,Comoros,0,0,1,0
+age_10_19,all,178,Congo,0,0,1,0
+age_10_19,all,180,Democratic Republic of the Congo,8,0,5,0
+age_10_19,all,188,Costa Rica,1,0,2,0
+age_10_19,all,191,Croatia,1,0,1,0
+age_10_19,all,192,Cuba,0,0,7,0
+age_10_19,all,196,Cyprus,0,0,1,0
+age_10_19,all,203,Czechia,1,0,0,0
+age_10_19,all,204,Benin,1,0,3,0
+age_10_19,all,208,Denmark,1,0,2,0
+age_10_19,all,214,Dominican Republic,4,0,1,0
+age_10_19,all,218,Ecuador,5,0,0,0
+age_10_19,all,222,El Salvador,2,0,2,0
+age_10_19,all,231,Ethiopia,15,0,7,0
+age_10_19,all,233,Estonia,0,0,1,0
+age_10_19,all,246,Finland,1,0,1,0
+age_10_19,all,250,France,2,0,4,0
+age_10_19,all,258,French Polynesia,0,0,1,0
+age_10_19,all,262,Djibouti,0,0,1,0
+age_10_19,all,268,Georgia,1,0,0,0
+age_10_19,all,270,Gambia,0,0,1,0
+age_10_19,all,275,State of Palestine,0,0,2,0
+age_10_19,all,276,Germany,3,0,7,0
+age_10_19,all,288,Ghana,0,0,5,0
+age_10_19,all,300,Greece,1,0,3,0
+age_10_19,all,308,Grenada,0,0,1,0
+age_10_19,all,312,Guadeloupe,0,0,1,0
+age_10_19,all,320,Guatemala,4,0,2,0
+age_10_19,all,324,Guinea,4,0,1,0
+age_10_19,all,332,Haiti,1,0,0,0
+age_10_19,all,340,Honduras,5,0,0,0
+age_10_19,all,344,"China, Hong Kong SAR",1,0,0,0
+age_10_19,all,348,Hungary,1,0,2,0
+age_10_19,all,352,Iceland,0,0,1,0
+age_10_19,all,356,India,65,33,282,214
+age_10_19,all,360,Indonesia,0,0,78,5
+age_10_19,all,364,Iran (Islamic Republic of),9,0,7,0
+age_10_19,all,368,Iraq,1,0,5,0
+age_10_19,all,372,Ireland,1,0,0,0
+age_10_19,all,376,Israel,0,0,3,0
+age_10_19,all,380,Italy,6,0,4,0
+age_10_19,all,384,Côte d'Ivoire,6,0,1,0
+age_10_19,all,388,Jamaica,1,0,3,0
+age_10_19,all,392,Japan,44,0,0,0
+age_10_19,all,398,Kazakhstan,3,0,0,0
+age_10_19,all,400,Jordan,0,0,5,0
+age_10_19,all,404,Kenya,8,0,3,0
+age_10_19,all,408,Dem. People's Republic of Korea,0,0,8,0
+age_10_19,all,410,Republic of Korea,10,0,4,0
+age_10_19,all,412,Kosovo (under UNSC res. 1244),0,0,1,0
+age_10_19,all,414,Kuwait,0,0,3,0
+age_10_19,all,417,Kyrgyzstan,1,0,2,0
+age_10_19,all,418,Lao People's Democratic Republic,5,0,0,0
+age_10_19,all,422,Lebanon,0,0,4,0
+age_10_19,all,426,Lesotho,1,0,1,0
+age_10_19,all,428,Latvia,0,0,1,0
+age_10_19,all,434,Libya,1,0,4,0
+age_10_19,all,446,"China, Macao SAR",0,0,1,0
+age_10_19,all,450,Madagascar,10,0,2,0
+age_10_19,all,454,Malawi,7,0,1,0
+age_10_19,all,458,Malaysia,0,0,6,0
+age_10_19,all,462,Maldives,0,0,1,0
+age_10_19,all,466,Mali,6,0,0,0
+age_10_19,all,474,Martinique,0,0,1,0
+age_10_19,all,480,Mauritius,0,0,1,0
+age_10_19,all,484,Mexico,7,0,6,0
+age_10_19,all,496,Mongolia,1,0,1,0
+age_10_19,all,498,Republic of Moldova,1,0,1,0
+age_10_19,all,504,Morocco,1,0,9,0
+age_10_19,all,508,Mozambique,15,0,0,0
+age_10_19,all,512,Oman,0,0,1,0
+age_10_19,all,524,Nepal,13,0,0,0
+age_10_19,all,528,Netherlands,2,0,2,0
+age_10_19,all,540,New Caledonia,0,0,1,0
+age_10_19,all,554,New Zealand,1,0,2,0
+age_10_19,all,558,Nicaragua,4,0,0,0
+age_10_19,all,562,Niger,7,0,0,0
+age_10_19,all,566,Nigeria,23,0,4,0
+age_10_19,all,578,Norway,1,0,2,0
+age_10_19,all,586,Pakistan,0,0,43,0
+age_10_19,all,591,Panama,0,0,1,0
+age_10_19,all,600,Paraguay,0,0,1,0
+age_10_19,all,604,Peru,4,0,0,0
+age_10_19,all,608,Philippines,4,0,9,0
+age_10_19,all,616,Poland,7,0,1,0
+age_10_19,all,620,Portugal,4,0,1,0
+age_10_19,all,630,Puerto Rico,2,0,1,0
+age_10_19,all,634,Qatar,0,0,1,0
+age_10_19,all,642,Romania,4,0,2,0
+age_10_19,all,643,Russian Federation,48,3,7,0
+age_10_19,all,646,Rwanda,1,0,4,0
+age_10_19,all,659,Saint Kitts and Nevis,0,0,1,0
+age_10_19,all,662,Saint Lucia,0,0,1,0
+age_10_19,all,670,Saint Vincent and the Grenadines,0,0,1,0
+age_10_19,all,682,Saudi Arabia,0,0,7,0
+age_10_19,all,686,Senegal,0,0,6,0
+age_10_19,all,688,Serbia,1,0,0,0
+age_10_19,all,690,Seychelles,0,0,1,0
+age_10_19,all,694,Sierra Leone,0,0,2,0
+age_10_19,all,702,Singapore,0,0,1,0
+age_10_19,all,703,Slovakia,1,0,0,0
+age_10_19,all,704,Viet Nam,23,0,3,0
+age_10_19,all,705,Slovenia,1,0,1,0
+age_10_19,all,706,Somalia,3,0,0,0
+age_10_19,all,710,South Africa,10,0,0,0
+age_10_19,all,716,Zimbabwe,5,0,2,0
+age_10_19,all,724,Spain,6,0,0,0
+age_10_19,all,728,South Sudan,0,0,1,0
+age_10_19,all,729,Sudan,4,0,6,0
+age_10_19,all,748,Eswatini,0,0,1,0
+age_10_19,all,752,Sweden,2,0,3,0
+age_10_19,all,756,Switzerland,1,0,1,0
+age_10_19,all,760,Syrian Arab Republic,0,0,6,0
+age_10_19,all,762,Tajikistan,2,0,3,0
+age_10_19,all,764,Thailand,9,0,2,0
+age_10_19,all,768,Togo,1,0,2,0
+age_10_19,all,780,Trinidad and Tobago,0,0,2,0
+age_10_19,all,784,United Arab Emirates,0,0,3,0
+age_10_19,all,788,Tunisia,1,0,3,0
+age_10_19,all,792,Türkiye,0,0,16,0
+age_10_19,all,795,Turkmenistan,1,0,3,0
+age_10_19,all,800,Uganda,8,0,1,0
+age_10_19,all,804,Ukraine,14,0,2,0
+age_10_19,all,807,North Macedonia,1,0,0,0
+age_10_19,all,818,Egypt,1,0,19,0
+age_10_19,all,826,United Kingdom,6,0,4,0
+age_10_19,all,834,United Republic of Tanzania,8,0,1,0
+age_10_19,all,840,United States of America,8,0,32,1
+age_10_19,all,854,Burkina Faso,5,0,2,0
+age_10_19,all,858,Uruguay,0,0,1,0
+age_10_19,all,860,Uzbekistan,2,0,7,0
+age_10_19,all,862,Venezuela (Bolivarian Republic of),9,0,0,0
+age_10_19,all,887,Yemen,3,0,3,0
+age_10_19,all,894,Zambia,6,0,1,0
