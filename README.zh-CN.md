@@ -2,9 +2,20 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 人口地理与出生记录
+
+**8 个专题** · 前一项使用网格人口数据，后一项在各国内部比较历年活产人数。
+
+| 专题 | 代表性发现 | 记录 |
+| --- | --- | --- |
+| [容纳全球一半人口，最小跨度是多少？](studies/HalfWorld/README.zh-CN.md) | 任意形状都算，地块也可分散。GHS-POP 的最小跨度从 2020 年的 6,319–6,330 公里增至 2025 年的 6,456–6,465 公里。两版人口图都跨过了 4,000 英里。 | [3](studies/HalfWorld/README.zh-CN.md#r001) |
+| [七国集团的出生人数都创新低了吗？](studies/BirthRecords/README.zh-CN.md) | 美国 1973 年、加拿大 2000 年的活产人数低于 2025 年。德国和意大利在所列序列中触及低点。英国、法国、日本的结论受统计范围限制。 | [1](studies/BirthRecords/README.zh-CN.md#r103) |
+
+[按学科浏览全部 103 条记录](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md) · 各条结果沿用相应专题的适用条件，归档时未独立复算。
+
 ## 母亲年龄与出生构成
 
-**本仓库共 6 个专题** · 两项研究均采用联合国人口估计。前者比较不同分母，后者拆分地区内部变化与地区之间的权重变化。
+两项研究均采用联合国人口估计。前者比较不同分母，后者拆分地区内部变化与地区之间的权重变化。
 
 | 研究 | 主要发现 | 证据 |
 | --- | --- | --- |
