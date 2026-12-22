@@ -2,9 +2,20 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## Population geography and birth records
+
+**8 studies** · The first study uses gridded population estimates. The second compares live birth series within each country.
+
+| Study | One finding | Records |
+| --- | --- | --- |
+| [How far apart can half the world live?](studies/HalfWorld/README.md) | On the GHS-POP grid, the smallest span containing half the population rose from 6,319–6,330 km in 2020 to 6,456–6,465 km in 2025. Both map series crossed 4,000 miles. | [3](studies/HalfWorld/README.md#r001) |
+| [Did births reach a low in every G7 country?](studies/BirthRecords/README.md) | US births in 1973 and Canadian births in 2000 were below their 2025 counts. Germany and Italy reached lows in the selected series in 2025. | [1](studies/BirthRecords/README.md#r103) |
+
+[Browse all 103 records by field](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md) · Reported findings retain the limits in each study. This edition adds no independent recalculation.
+
 ## Maternal age and the share of births
 
-**6 studies in this collection** · Both studies use UN demographic estimates. The first changes the denominator, the second separates changes within and between locations.
+Both studies use UN demographic estimates. The first changes the denominator, the second separates changes within and between locations.
 
 | Study | Finding | Evidence |
 | --- | --- | --- |
