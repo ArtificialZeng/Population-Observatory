@@ -2,9 +2,20 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## Public data notes
+
+**2 studies · 5 records** · [Research index](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md#field-population-observatory)
+
+| Study | One reported finding | Records |
+|---|---|---|
+| [Birth counts and family formation](studies/BirthCohorts/README.md) | At age 30, the estimated share of women who had no children was higher in every birth year from 1972 to 1979 than in any year from 1961 to 1967. Age 40 was the first age when every one of those later birth years had a lower share than every earlier one. The gap persisted through 45. | [161](studies/BirthCohorts/README.md#r161) · [182](studies/BirthCohorts/README.md#r182) · [183](studies/BirthCohorts/README.md#r183) |
+| [Migration flows and asylum decisions](studies/MigrationDecisions/README.md) | Permanent-type migration fell by 1.6% across the 37 OECD members with reported figures for 2024 and 2025. Removing the United States turns that decline into a 2.2% increase. Also removing Portugal brings the change back to a 1.7% decline. | [206](studies/MigrationDecisions/README.md#r206) · [207](studies/MigrationDecisions/README.md#r207) |
+
+Gemini (Carbon, High) analysed public sources for these notes. The figures have not been independently recalculated for publication. Some records revisit the same data or report results from the cited authors.
+
 ## Population geography and birth records
 
-**8 studies** · The first study uses gridded population estimates. The second compares live birth series within each country.
+**8 earlier studies** · The first study uses gridded population estimates. The second compares live birth series within each country.
 
 | Study | One finding | Records |
 | --- | --- | --- |
