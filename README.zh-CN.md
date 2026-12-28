@@ -2,9 +2,20 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 公开数据研究记录
+
+**2 个专题 · 5 条记录** · [总索引](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md#field-population-observatory)
+
+| 专题 | 一项报告结果 | 记录 |
+|---|---|---|
+| [出生统计与生育历程](studies/BirthCohorts/README.zh-CN.md) | 两个出生年代的无子女比例范围在 34 岁首次重叠，到 40 岁时高低次序完全反转。 | [161](studies/BirthCohorts/README.zh-CN.md#r161) · [182](studies/BirthCohorts/README.zh-CN.md#r182) · [183](studies/BirthCohorts/README.zh-CN.md#r183) |
+| [移民流量与庇护裁定](studies/MigrationDecisions/README.zh-CN.md) | 去掉美国后 36 国永久型移民合计增长 2.2%，但其中 24 国减少。再去掉葡萄牙后合计下降 1.7%。 | [206](studies/MigrationDecisions/README.zh-CN.md#r206) · [207](studies/MigrationDecisions/README.zh-CN.md#r207) |
+
+这些记录由 Gemini（Carbon，High）依据公开资料整理，发布时未独立复算。部分记录使用同一批数据，或转述所引文献的研究结果。
+
 ## 人口地理与出生记录
 
-**8 个专题** · 前一项使用网格人口数据，后一项在各国内部比较历年活产人数。
+**此前收录的 8 个专题** · 前一项使用网格人口数据，后一项在各国内部比较历年活产人数。
 
 | 专题 | 代表性发现 | 记录 |
 | --- | --- | --- |
