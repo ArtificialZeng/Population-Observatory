@@ -4,12 +4,14 @@
 
 ## 公开数据研究记录
 
-**2 个专题 · 5 条记录** · [总索引](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md#field-population-observatory)
+**4 个专题 · 21 条记录** · [总索引](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md#field-population-observatory)
 
 | 专题 | 一项报告结果 | 记录 |
 |---|---|---|
 | [出生统计与生育历程](studies/BirthCohorts/README.zh-CN.md) | 两个出生年代的无子女比例范围在 34 岁首次重叠，到 40 岁时高低次序完全反转。 | [161](studies/BirthCohorts/README.zh-CN.md#r161) · [182](studies/BirthCohorts/README.zh-CN.md#r182) · [183](studies/BirthCohorts/README.zh-CN.md#r183) |
 | [移民流量与庇护裁定](studies/MigrationDecisions/README.zh-CN.md) | 去掉美国后 36 国永久型移民合计增长 2.2%，但其中 24 国减少。再去掉葡萄牙后合计下降 1.7%。 | [206](studies/MigrationDecisions/README.zh-CN.md#r206) · [207](studies/MigrationDecisions/README.zh-CN.md#r207) |
+| [生育率新低、人口老龄化与家庭结构变迁](studies/FertilityAndAging/README.zh-CN.md) | 2024 欧洲 TFR 跌至 1.34 新低（29 国五年无一例外下跌），分年龄分解证实 35–44 岁大龄补生补偿率由 +66.2% 断崖转负至 -11.2%（11 国大龄转跌），并定量区分南欧“二孩断层”与北欧/波罗的海“无孩化门槛”。 | [290](studies/FertilityAndAging/README.zh-CN.md#r290) · [310](studies/FertilityAndAging/README.zh-CN.md#r310) · [345](studies/FertilityAndAging/README.zh-CN.md#r345) · [353](studies/FertilityAndAging/README.zh-CN.md#r353) · [374](studies/FertilityAndAging/README.zh-CN.md#r374) · [540](studies/FertilityAndAging/README.zh-CN.md#r540) |
+| [欧洲居留许可、入籍、移出、庇护与移民就业](studies/EuropeanMigration/README.zh-CN.md) | Eurostat 2026-12-10 台账打破单一“移民就业落后”叙事：欧盟流动劳工（77.6%）反超本土（77.2%），非欧盟男性（78.1%）在 13 国追平或反超本土男性，真正断层在非欧盟女性（59.4%，落差 -13.7 pp 达男性 4.42 倍）；串联 41.4% 过度学历、OECD 34% 初始工资折价及乌克兰 TPD 捷克 66% vs 德国逾半失业的制度分岔。 | [328](studies/EuropeanMigration/README.zh-CN.md#r328) · [389](studies/EuropeanMigration/README.zh-CN.md#r389) · [440](studies/EuropeanMigration/README.zh-CN.md#r440) · [451](studies/EuropeanMigration/README.zh-CN.md#r451) · [461](studies/EuropeanMigration/README.zh-CN.md#r461) · [478](studies/EuropeanMigration/README.zh-CN.md#r478) · [492](studies/EuropeanMigration/README.zh-CN.md#r492) · [566](studies/EuropeanMigration/README.zh-CN.md#r566) · [576](studies/EuropeanMigration/README.zh-CN.md#r576) · [583](studies/EuropeanMigration/README.zh-CN.md#r583) |
 
 这些记录由 Gemini（Carbon，High）依据公开资料整理，发布时未独立复算。部分记录使用同一批数据，或转述所引文献的研究结果。
 
